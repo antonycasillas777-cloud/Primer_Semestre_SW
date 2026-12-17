@@ -6,6 +6,29 @@
 
 ¿Por qué existen tantos lenguajes? El informe recorre su evolución y compara las tareas para las que se diseñaron.
 
+## Qué cambia cuando evoluciona un lenguaje
+
+Una misma tarea, como calcular el promedio de un curso, puede describirse a distintos niveles. Cerca del procesador importa dónde se guardan los valores y qué instrucciones los manipulan. En un lenguaje de alto nivel se puede expresar la operación con variables, un ciclo y una división. Esa distancia entre la intención del programador y las instrucciones de la máquina es una de las ideas centrales del informe.
+
+El recorrido histórico muestra cómo influyó el problema que se necesitaba resolver. FORTRAN, presentado en 1957, facilitó expresar fórmulas del cálculo científico. COBOL, de 1959, orientó su vocabulario al procesamiento de registros comerciales. Smalltalk desarrolló la idea de objetos que se comunican mediante mensajes. En los ejercicios de la unidad se reconocen estas preocupaciones al calcular promedios, procesar ventas y representar una prenda con acciones propias.
+
+## Generación y paradigma responden preguntas distintas
+
+El informe organiza los lenguajes desde las instrucciones de máquina y el ensamblador hasta lenguajes de alto nivel, consultas especializadas y enfoques basados en restricciones. Esta clasificación por generaciones permite hablar del grado de detalle que el programador debe expresar. No funciona como una clasificación de calidad. Una herramienta especializada puede resolver una tarea concreta con menos instrucciones que una de uso general.
+
+El paradigma describe cómo se organiza la solución. En un programa imperativo se escribe una secuencia de acciones. La programación estructurada organiza decisiones y ciclos. La orientación a objetos reúne estado y comportamiento. Java y C++ permiten resolver los ejercicios básicos mediante pasos secuenciales y también representar entidades mediante clases. El ejemplo del jean muestra cómo dos métodos distintos operan sobre la misma instancia.
+
+### Cinco niveles de abstracción del informe
+
+| Generación | Idea principal | Qué expresa quien programa |
+|---|---|---|
+| 1GL | Código máquina | Instrucciones que reconoce directamente el procesador |
+| 2GL | Ensamblador | Operaciones mediante nombres simbólicos |
+| 3GL | Lenguajes de alto nivel | Variables, expresiones, funciones y control de flujo |
+| 4GL | Lenguajes orientados a tareas | El resultado requerido, como una consulta sobre datos |
+| 5GL | Lógica y restricciones | Condiciones que debe cumplir una solución |
+
+
 ## 🕰️ Tres preguntas para recorrer el informe
 
 | Pregunta | Punto de partida |
