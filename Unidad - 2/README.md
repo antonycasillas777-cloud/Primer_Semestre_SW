@@ -1,23 +1,13 @@
-<div align="center">
+<a id="inicio"></a>
 
 # 🚀 UNIDAD 2
 ## Algoritmos y Lógica de Programación
 
 ### Programación orientada a objetos, ficheros y arreglos
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-
-<br><br>
-
 **Universidad Técnica de Ambato**
 
 *Facultad de Ingeniería en Sistemas, Electrónica e Industrial*
-
-</div>
 
 ---
 
@@ -85,14 +75,27 @@
 
 ## 📖 Introducción
 
-La segunda unidad de la asignatura de Algoritmos y Lógica de Programación constituye una continuación de los conocimientos adquiridos durante el primer parcial, incorporando nuevos mecanismos para organizar, almacenar, procesar y administrar información mediante programas informáticos.
+La segunda unidad de la asignatura de Algoritmos y Lógica de
+Programación constituye una continuación de los conocimientos
+adquiridos durante el primer parcial, incorporando nuevos mecanismos
+para organizar, almacenar, procesar y administrar información
+mediante programas informáticos.
 
-Durante esta unidad se estudian los fundamentos de la **Programación Orientada a Objetos (POO)**, la creación de clases, instanciación de objetos, implementación de métodos, manejo de ficheros, procesamiento de arreglos y desarrollo de soluciones que permiten representar situaciones del mundo real.
+Durante esta unidad se estudian los fundamentos de la
+**Programación Orientada a Objetos (POO)**, la creación de clases,
+instanciación de objetos, implementación de métodos, manejo de
+ficheros y procesamiento de arreglos.
 
-Las actividades desarrolladas integran componentes teóricos y prácticos mediante ejercicios de programación, investigaciones, talleres, exposiciones, pruebas de escritorio, documentación técnica y un proyecto integrador.
+Las actividades desarrolladas integran componentes teóricos y
+prácticos mediante ejercicios de programación, investigaciones,
+talleres, exposiciones, pruebas de escritorio, documentación
+técnica y un proyecto integrador.
 
 > [!IMPORTANT]
-> El propósito de esta unidad es fortalecer la capacidad de diseñar programas organizados, reutilizables y capaces de administrar información mediante estructuras de datos y objetos que colaboran entre sí.
+> El propósito de esta unidad es fortalecer la capacidad de diseñar
+> programas organizados, reutilizables y capaces de administrar
+> información mediante estructuras de datos y objetos que colaboran
+> entre sí.
 
 ---
 
@@ -104,9 +107,9 @@ Las actividades desarrolladas integran componentes teóricos y prácticos median
 | Organización | Variables y estructuras de control | Clases, objetos y métodos |
 | Almacenamiento | Variables, arreglos y matrices | Objetos, arreglos y ficheros |
 | Procesamiento | Condiciones y ciclos | Métodos y estructuras de datos |
-| Persistencia | Principalmente durante la ejecución | Archivos de texto |
+| Persistencia | Durante la ejecución | Archivos de texto |
 | Diseño | Algoritmos secuenciales | Colaboración entre objetos |
-| Proyecto integrador | Especificación de requisitos | Desarrollo y evaluación del sistema |
+| Proyecto integrador | Especificación de requisitos | Desarrollo y evaluación |
 
 ---
 
@@ -114,23 +117,26 @@ Las actividades desarrolladas integran componentes teóricos y prácticos median
 
 ## 🎯 Objetivos de aprendizaje
 
-### 🎯 Objetivo general
+### Objetivo general
 
-Desarrollar habilidades de programación mediante la aplicación de los fundamentos de la programación orientada a objetos, el manejo de archivos y el procesamiento de estructuras de datos, permitiendo construir soluciones informáticas organizadas y eficientes.
+Desarrollar habilidades de programación mediante la aplicación
+de los fundamentos de la programación orientada a objetos,
+el manejo de archivos y el procesamiento de estructuras de datos,
+permitiendo construir soluciones informáticas organizadas.
 
-### 📌 Objetivos específicos
+### Objetivos específicos
 
-- Comprender los principios fundamentales de la programación orientada a objetos.
-- Identificar las diferencias entre clases, objetos, atributos y métodos.
+- Comprender los principios fundamentales de la POO.
+- Identificar clases, objetos, atributos y métodos.
 - Implementar métodos con parámetros y valores de retorno.
 - Comprender el funcionamiento de las referencias en Java.
-- Aplicar mecanismos de encapsulamiento mediante getters y setters.
+- Aplicar encapsulamiento mediante getters y setters.
 - Crear, leer, modificar y eliminar archivos de texto.
-- Utilizar arreglos para almacenar y procesar conjuntos de datos.
+- Utilizar arreglos para almacenar conjuntos de datos.
 - Implementar algoritmos de búsqueda y ordenamiento.
-- Realizar pruebas de escritorio y comprobaciones de resultados.
+- Realizar pruebas de escritorio.
 - Fortalecer las habilidades de exposición y trabajo colaborativo.
-- Integrar conocimientos mediante el desarrollo de un proyecto de software.
+- Integrar conocimientos mediante un proyecto de software.
 
 ---
 
@@ -202,10 +208,10 @@ Desarrollar habilidades de programación mediante la aplicación de los fundamen
 
 ```mermaid
 flowchart TD
-    A[📚 Unidad 2] --> B[🧩 Programación Orientada a Objetos]
-    A --> C[📂 Manejo de Ficheros]
-    A --> D[📊 Arreglos]
-    
+    A[Unidad 2] --> B[Programación Orientada a Objetos]
+    A --> C[Manejo de Ficheros]
+    A --> D[Arreglos]
+
     B --> E[Clases y Objetos]
     E --> F[Atributos y Métodos]
     F --> G[Encapsulamiento y Referencias]
@@ -218,11 +224,11 @@ flowchart TD
     K --> L[Búsqueda y Ordenamiento]
     L --> M[Procesamiento de Datos]
 
-    G --> N[🚀 Integración de conocimientos]
+    G --> N[Integración de conocimientos]
     J --> N
     M --> N
 
-    N --> O[🏥 Proyecto Integrador Dorotek]
+    N --> O[Proyecto Integrador Dorotek]
 
     style A fill:#1565C0,color:#fff
     style B fill:#6A1B9A,color:#fff
@@ -242,35 +248,35 @@ flowchart TD
 
 | N.º | Actividad | Contenido principal | Acceso |
 |:---:|:---|:---|:---:|
-| APE 4 | Clases, objetos y métodos | Fundamentos de POO y colaboración entre objetos | [📂 Abrir](01%20-%20SwApe%20Clases%20Objetos%20y%20Metodos/README.md) |
-| APE 5 | Creación de ficheros | Lectura, escritura y procesamiento de archivos | [📂 Abrir](02%20-%20SwApe%20Creacion%20Ficheros/README.md) |
-| APE 6 | Algoritmos y lógica de programación | Arreglos, búsquedas y procesamiento de datos | [📂 Abrir](03%20-%20SwApe%20Algoritmos%20y%20LogicaProg/README.md) |
+| APE 4 | Clases, objetos y métodos | Fundamentos de POO | [📂 Abrir](01%20-%20SwApe%20Clases%20Objetos%20y%20Metodos/README.md) |
+| APE 5 | Creación de ficheros | Lectura, escritura y procesamiento | [📂 Abrir](02%20-%20SwApe%20Creacion%20Ficheros/README.md) |
+| APE 6 | Algoritmos y lógica de programación | Arreglos y búsquedas | [📂 Abrir](03%20-%20SwApe%20Algoritmos%20y%20LogicaProg/README.md) |
 
 ### 🟩 Tareas académicas y talleres
 
 | N.º | Actividad | Contenido principal | Acceso |
 |:---:|:---|:---|:---:|
-| T1 | Actividad asincrónica | Introducción a clases y objetos | [📂 Abrir](04%20-%20T1%20Actividad%20Asincronica/README.md) |
-| T2 | Fase 1 APE 4 | Ejercicios de POO en Java y C++ | [📂 Abrir](05%20-%20T2%20Fase%201%20Ape%204/README.md) |
-| T2.1 | Fase 2 APE 4 | Métodos, parámetros y retornos | [📂 Abrir](06%20-%20T2.1%20Fase%202%20Ape%204/README.md) |
-| T3 | Taller de ficheros | Administración de archivos de texto | [📂 Abrir](09%20-%20T3%20Taller%20Ficheros/README.md) |
-| T4 | Fundamentos y lectura de archivos | Memoria, almacenamiento y lectura | [📂 Abrir](10%20-%20T4%20Fundamentos%20y%20LecturaArchiv/README.md) |
-| T5 | Arreglos | Índices, recorridos y promedios | [📂 Abrir](11%20-%20T5%20Arreglos/README.md) |
-| T6 | Fase 1 APE 6 | Desarrollo manual de algoritmos | [📂 Abrir](12%20-%20T6%20Fase%201%20Ape%206/README.md) |
+| T1 | Actividad asincrónica | Clases y objetos | [📂 Abrir](04%20-%20T1%20Actividad%20Asincronica/README.md) |
+| T2 | Fase 1 APE 4 | POO en Java y C++ | [📂 Abrir](05%20-%20T2%20Fase%201%20Ape%204/README.md) |
+| T2.1 | Fase 2 APE 4 | Métodos y parámetros | [📂 Abrir](06%20-%20T2.1%20Fase%202%20Ape%204/README.md) |
+| T3 | Taller de ficheros | Administración de archivos | [📂 Abrir](09%20-%20T3%20Taller%20Ficheros/README.md) |
+| T4 | Fundamentos y lectura de archivos | Memoria y almacenamiento | [📂 Abrir](10%20-%20T4%20Fundamentos%20y%20LecturaArchiv/README.md) |
+| T5 | Arreglos | Índices y recorridos | [📂 Abrir](11%20-%20T5%20Arreglos/README.md) |
+| T6 | Fase 1 APE 6 | Desarrollo manual | [📂 Abrir](12%20-%20T6%20Fase%201%20Ape%206/README.md) |
 | T6.1 | Fase 2 APE 6 | Implementación y verificación | [📂 Abrir](13%20-%20T6.1%20Fase%202%20Ape%206/README.md) |
 
 ### 🟨 Exposiciones y actividades prácticas
 
 | N.º | Actividad | Descripción | Acceso |
 |:---:|:---|:---|:---:|
-| T7 | Presentación de temas | Planificación, exposición y evaluación de POO | [🎤 Explorar](14%20-%20T7%20Presentacion%20de%20Temas/README.md) |
+| T7 | Presentación de temas | Exposición y evaluación de POO | [🎤 Explorar](14%20-%20T7%20Presentacion%20de%20Temas/README.md) |
 | T8 | Programa Biblioteca | Instanciación, getters y setters | [📖 Explorar](15%20-%20T8%20Programa%20Biblioteca/README.md) |
 
 ### 🟪 Proyecto integrador
 
 | N.º | Proyecto | Descripción | Acceso |
 |:---:|:---|:---|:---:|
-| P02 | Dorotek | Historia clínica electrónica, agenda y atención mediante WhatsApp | [🚀 Explorar](16%20-%20P02%20Proyecto%20Final/README.md) |
+| P02 | Dorotek | Historia clínica electrónica y agenda médica | [🚀 Explorar](16%20-%20P02%20Proyecto%20Final/README.md) |
 
 ---
 
@@ -279,7 +285,8 @@ flowchart TD
 ## 🧩 Catálogo de ejercicios desarrollados
 
 > [!TIP]
-> Selecciona cualquiera de los siguientes bloques para consultar los ejercicios correspondientes, sus objetivos y los conceptos aplicados.
+> Selecciona los siguientes bloques para consultar los ejercicios,
+> sus objetivos y los conceptos aplicados.
 
 <details>
 <summary><b>🟣 APE 4 — Clases, objetos y métodos · 18 ejercicios</b></summary>
@@ -290,24 +297,24 @@ flowchart TD
 
 | N.º | Ejercicio | Conceptos aplicados |
 |:---:|:---|:---|
-| 01 | Notas del curso | Objetos, promedios y clasificación |
-| 02 | Inventario de una tienda | Productos, precios y existencias |
-| 03 | Veterinaria | Objetos y referencias compartidas |
-| 04 | Cuenta de ahorro | Atributos y ciclos repetitivos |
+| 01 | Notas del curso | Objetos y promedios |
+| 02 | Inventario de una tienda | Productos y existencias |
+| 03 | Veterinaria | Referencias compartidas |
+| 04 | Cuenta de ahorro | Atributos y ciclos |
 | 05 | Biblioteca | Relación entre libros y socios |
 
 ### Grupo 2 · Fundamentos de métodos
 
 | N.º | Ejercicio | Conceptos aplicados |
 |:---:|:---|:---|
-| 01 | Tipos de retorno | Métodos que devuelven resultados |
+| 01 | Tipos de retorno | Métodos con resultados |
 | 02 | Métodos void | Ejecución de acciones |
 | 03 | Parámetros y argumentos | Recepción de información |
 | 04 | Paso por valor | Copia de valores |
 | 05 | Cálculo de promedio | Múltiples parámetros |
 | 06 | Validación de edad | Retorno booleano |
 | 07 | Clase Producto | Atributos y métodos |
-| 08 | Instanciación en main | Creación e invocación de objetos |
+| 08 | Instanciación en main | Creación de objetos |
 
 ### Grupo 3 · Objetos que colaboran
 
@@ -316,23 +323,19 @@ flowchart TD
 | 01 | Libro y Autor | Objeto como atributo |
 | 02 | Rectángulo | Métodos de cálculo |
 | 03 | Producto y Venta | Objeto como parámetro |
-| 04 | Transferencias | Colaboración entre cuentas simuladas |
+| 04 | Transferencias | Colaboración entre objetos |
 | 05 | Préstamo de libros | Interacción entre clases |
 
-<div align="center">
-
 [📂 Consultar documentación de APE 4](01%20-%20SwApe%20Clases%20Objetos%20y%20Metodos/README.md)
-
-</div>
 
 </details>
 
 <details>
-<summary><b>🟢 APE 5 — Creación, lectura y escritura de ficheros · 10 ejercicios</b></summary>
+<summary><b>🟢 APE 5 — Manejo de ficheros · 10 ejercicios</b></summary>
 
 <br>
 
-| N.º | Ejercicio | Archivo utilizado | Concepto principal |
+| N.º | Ejercicio | Archivo | Concepto |
 |:---:|:---|:---|:---|
 | 01 | Agencia de detectives | `pistas.txt` | Lectura por líneas |
 | 02 | Estación espacial | `mensaje.txt` | Lectura de caracteres |
@@ -345,11 +348,7 @@ flowchart TD
 | 09 | Diario de exploradores | `descubrimientos.txt` | Registro de información |
 | 10 | Ventas de cafetería | `ventas.txt` | Procesamiento de ventas |
 
-<div align="center">
-
 [📂 Consultar documentación de APE 5](02%20-%20SwApe%20Creacion%20Ficheros/README.md)
-
-</div>
 
 </details>
 
@@ -360,23 +359,19 @@ flowchart TD
 
 | N.º | Ejercicio | Conceptos aplicados |
 |:---:|:---|:---|
-| 01 | Control de gastos semanales | Promedios y actualización de valores |
-| 02 | Filtro de producción | Índices pares y valores impares |
-| 03 | Asistencia y rendimiento | Validación y estadísticas académicas |
+| 01 | Control de gastos semanales | Actualización de valores |
+| 02 | Filtro de producción | Índices y condiciones |
+| 03 | Asistencia y rendimiento | Estadísticas académicas |
 | 04 | Búsqueda y conteo | Frecuencia y primera posición |
 | 05 | Máximo y mínimo | Arreglos paralelos |
 | 06 | Ejercicio integrador | Arrays.copyOf, sort y binarySearch |
 
-<div align="center">
-
 [📂 Consultar documentación de APE 6](03%20-%20SwApe%20Algoritmos%20y%20LogicaProg/README.md)
-
-</div>
 
 </details>
 
 <details>
-<summary><b>🟠 T3 — Taller de manejo de ficheros · 10 ejercicios</b></summary>
+<summary><b>🟠 T3 — Taller de ficheros · 10 ejercicios</b></summary>
 
 <br>
 
@@ -385,19 +380,15 @@ flowchart TD
 | 01 | Crear archivo | Crear un archivo de texto |
 | 02 | Escribir archivo | Registrar estudiantes |
 | 03 | Eliminar archivo | Comprobar el borrado |
-| 04 | Registro de calificaciones | Almacenar información académica |
-| 05 | Registro de productos | Anexar nuevos registros |
-| 06 | Sistema de ventas | Calcular valores acumulados |
+| 04 | Registro de calificaciones | Información académica |
+| 05 | Registro de productos | Anexar registros |
+| 06 | Sistema de ventas | Calcular acumulados |
 | 07 | Explorar archivo | Consultar propiedades |
 | 08 | Escribir materias | Crear una lista inicial |
-| 09 | Agregar materias | Conservar información anterior |
-| 10 | Ciclo de vida | Creación y eliminación de archivos temporales |
-
-<div align="center">
+| 09 | Agregar materias | Conservar información |
+| 10 | Ciclo de vida | Crear y eliminar archivos temporales |
 
 [📂 Consultar taller de ficheros](09%20-%20T3%20Taller%20Ficheros/README.md)
-
-</div>
 
 </details>
 
@@ -413,14 +404,17 @@ pie showData
     "APE 6 - Arreglos" : 6
 ```
 
-| Práctica | Ejercicios | Porcentaje aproximado |
+| Práctica | Ejercicios | Porcentaje |
 |:---|---:|---:|
 | 🟣 APE 4 | 18 | 52,94 % |
 | 🟢 APE 5 | 10 | 29,41 % |
 | 🔵 APE 6 | 6 | 17,65 % |
 | **Total** | **34** | **100 %** |
 
-> El gráfico considera únicamente los ejercicios agrupados en las tres prácticas APE. Las tareas complementarias y las distintas fases se presentan por separado.
+> [!NOTE]
+> La distribución corresponde exclusivamente a las tres prácticas
+> APE. Las tareas complementarias se presentan por separado para
+> evitar contabilizar nuevamente los mismos ejercicios.
 
 ---
 
@@ -428,22 +422,26 @@ pie showData
 
 # 🧩 Fundamentos de programación orientada a objetos
 
-La programación orientada a objetos permite representar elementos del mundo real mediante estructuras que reúnen información y comportamiento.
+La programación orientada a objetos permite representar elementos
+del mundo real mediante estructuras que reúnen información y
+comportamiento.
 
-Una clase define las características que tendrán sus objetos, mientras que cada instancia posee su propio estado y puede ejecutar las operaciones definidas en la clase.
+Una clase define las características de sus objetos, mientras que
+cada instancia mantiene su propio estado y puede ejecutar las
+operaciones definidas en la clase.
 
 ## 🔹 Conceptos fundamentales
 
 | Concepto | Descripción | Ejemplo |
 |:---|:---|:---|
 | Clase | Estructura que define objetos | Estudiante |
-| Objeto | Instancia concreta de una clase | Un estudiante registrado |
-| Atributo | Información almacenada | Nombre, edad y carrera |
-| Método | Acción que realiza un objeto | Calcular promedio |
+| Objeto | Instancia concreta | Un estudiante registrado |
+| Atributo | Información almacenada | Nombre y edad |
+| Método | Acción realizada por un objeto | Calcular promedio |
 | Constructor | Inicialización de una instancia | `new Estudiante()` |
-| Referencia | Valor que permite acceder a un objeto | `estudiante1` |
-| Encapsulamiento | Control del acceso al estado interno | Atributos privados |
-| Instanciación | Creación de objetos | Operador `new` |
+| Referencia | Permite acceder a un objeto | `estudiante1` |
+| Encapsulamiento | Control del estado interno | Atributos privados |
+| Instanciación | Creación de objetos | Operador new |
 
 ---
 
@@ -464,7 +462,7 @@ classDiagram
     }
 ```
 
-### 💻 Ejemplo de implementación en Java
+### ☕ Ejemplo de implementación
 
 ```java
 public class Estudiante {
@@ -506,7 +504,8 @@ public class Estudiante {
 
 ### 📤 Creación de un objeto
 
-Dentro del método principal se puede crear una instancia y consultar sus resultados.
+Dentro del método principal se puede crear una instancia y
+consultar sus resultados.
 
 ```java
 Estudiante e1 = new Estudiante(
@@ -536,7 +535,8 @@ Aprobado: true
 
 ### 🔒 Encapsulamiento
 
-Permite proteger los atributos de una clase y controlar su acceso mediante métodos públicos.
+Permite proteger los atributos de una clase y controlar el
+acceso mediante métodos públicos.
 
 **Elementos utilizados**
 
@@ -550,14 +550,15 @@ Permite proteger los atributos de una clase y controlar su acceso mediante méto
 
 ### 🎭 Abstracción
 
-Permite representar únicamente las características relevantes de un objeto para solucionar un problema determinado.
+Permite representar las características relevantes de un objeto
+para solucionar un problema determinado.
 
 **Ejemplos**
 
 - Nombre de un estudiante.
 - Precio de un producto.
 - Disponibilidad de un libro.
-- Calificación de una asignatura.
+- Calificación académica.
 
 </td>
 </tr>
@@ -567,7 +568,8 @@ Permite representar únicamente las características relevantes de un objeto par
 
 ### 🧬 Herencia
 
-Permite establecer relaciones entre clases generales y especializadas, compartiendo atributos y comportamientos.
+Permite establecer relaciones entre clases generales y
+especializadas, compartiendo atributos y comportamientos.
 
 **Ejemplo conceptual**
 
@@ -581,7 +583,8 @@ Permite establecer relaciones entre clases generales y especializadas, compartie
 
 ### 🔄 Polimorfismo
 
-Permite utilizar una misma operación con diferentes comportamientos según el objeto que la implementa.
+Permite utilizar una misma operación con diferentes
+comportamientos según el objeto que la implementa.
 
 **Ejemplo conceptual**
 
@@ -597,7 +600,8 @@ Permite utilizar una misma operación con diferentes comportamientos según el o
 
 ## ⚙️ Métodos, parámetros y retornos
 
-Los métodos permiten dividir un problema en operaciones pequeñas que pueden reutilizarse desde diferentes partes del programa.
+Los métodos permiten dividir un problema en operaciones pequeñas
+que pueden reutilizarse desde diferentes partes del programa.
 
 | Tipo de método | Ejemplo | Función |
 |:---|:---|:---|
@@ -608,7 +612,7 @@ Los métodos permiten dividir un problema en operaciones pequeñas que pueden re
 | Retorno de texto | `String getNombre()` | Obtener información |
 | Con parámetros | `double sumar(double a, double b)` | Procesar argumentos |
 
-### Ejemplo de cálculo de inventario
+### 📦 Ejemplo de cálculo de inventario
 
 ```java
 class Producto {
@@ -627,7 +631,7 @@ class Producto {
 }
 ```
 
-### Prueba de escritorio
+### 🧪 Prueba de escritorio
 
 | Variable | Valor |
 |:---|---:|
@@ -640,9 +644,13 @@ class Producto {
 
 # 📂 Manejo de ficheros en Java
 
-Los ficheros permiten almacenar información de manera persistente, facilitando su recuperación después de finalizar la ejecución de un programa.
+Los ficheros permiten almacenar información de manera persistente,
+facilitando su recuperación después de finalizar la ejecución
+de un programa.
 
-Durante esta unidad se trabaja principalmente con archivos de texto mediante las herramientas proporcionadas por el paquete `java.io`.
+Durante esta unidad se trabaja principalmente con archivos de
+texto mediante las herramientas proporcionadas por el paquete
+`java.io`.
 
 ## 📚 Clases utilizadas
 
@@ -654,7 +662,7 @@ Durante esta unidad se trabaja principalmente con archivos de texto mediante las
 | `FileWriter` | Escribir información |
 | `BufferedWriter` | Gestionar escritura mediante un búfer |
 | `IOException` | Controlar errores de entrada y salida |
-| `NumberFormatException` | Controlar conversiones numéricas inválidas |
+| `NumberFormatException` | Controlar conversiones inválidas |
 
 ## 🔄 Ciclo de vida de un archivo
 
@@ -691,11 +699,11 @@ flowchart TD
 
 | Característica | 🧠 Memoria RAM | 💾 Almacenamiento |
 |:---|:---|:---|
-| Duración de los datos | Temporal | Persistente |
+| Duración | Temporal | Persistente |
 | Velocidad habitual | Mayor | Menor |
-| Información | Variables y objetos en ejecución | Archivos y registros |
+| Información | Variables y objetos | Archivos y registros |
 | Al apagar el equipo | Se pierde | Se conserva |
-| Ejemplo | Arreglo de calificaciones | `notas.txt` |
+| Ejemplo | Arreglo de notas | `notas.txt` |
 
 ---
 
@@ -704,10 +712,6 @@ flowchart TD
 El siguiente programa permite almacenar información académica
 de estudiantes en un archivo de texto y recuperar posteriormente
 su contenido mediante una lectura secuencial.
-
-Para su implementación se utilizan las clases `FileWriter`,
-`FileReader` y `BufferedReader`, pertenecientes al paquete
-`java.io` de Java.
 
 ### 🎯 Objetivos del ejercicio
 
@@ -753,11 +757,9 @@ public class ManejoArchivos {
 
                 String linea;
 
-                // Recorrer todas las líneas del archivo
                 while ((linea = lector.readLine()) != null) {
 
                     System.out.println(linea);
-
                 }
             }
 
@@ -776,17 +778,17 @@ public class ManejoArchivos {
 
 ```mermaid
 flowchart TD
-    A[Inicio] --> B[Crear o abrir estudiantes.txt]
+    A[Inicio] --> B[Crear estudiantes.txt]
     B --> C[Escribir registros]
     C --> D[Cerrar escritor]
     D --> E[Abrir archivo para lectura]
     E --> F[Leer siguiente línea]
     F --> G{¿La línea es distinta de null?}
-    G -->|Sí| H[Mostrar información en consola]
+    G -->|Sí| H[Mostrar información]
     H --> F
     G -->|No| I[Cerrar lector]
     I --> J[Fin]
-    B -.->|Error de entrada o salida| K[Capturar IOException]
+    B -.->|Error| K[Capturar IOException]
     C -.-> K
     E -.-> K
     F -.-> K
@@ -804,24 +806,21 @@ flowchart TD
 
 ### 🔍 Explicación del código
 
-| Instrucción | Función dentro del programa |
+| Instrucción | Función |
 |:---|:---|
-| `import java.io.*` | Importa las clases necesarias para trabajar con archivos |
-| `FileWriter` | Permite crear y escribir información en un archivo |
+| `import java.io.*` | Importa las clases necesarias |
+| `FileWriter` | Permite escribir información |
 | `write()` | Escribe una cadena de caracteres |
 | `\n` | Introduce un salto de línea |
-| `FileReader` | Permite leer caracteres desde un archivo |
-| `BufferedReader` | Facilita la lectura de líneas completas |
-| `String linea` | Almacena temporalmente cada registro leído |
-| `readLine()` | Recupera la siguiente línea disponible |
-| `while` | Repite la lectura mientras exista información |
-| `null` | Indica que se alcanzó el final del archivo |
+| `FileReader` | Lee caracteres desde un archivo |
+| `BufferedReader` | Facilita la lectura de líneas |
+| `String linea` | Almacena el registro leído |
+| `readLine()` | Recupera la siguiente línea |
+| `while` | Repite el proceso de lectura |
+| `null` | Indica el final del archivo |
 | `try-with-resources` | Cierra automáticamente los recursos |
-| `catch` | Captura y gestiona excepciones |
+| `catch` | Gestiona excepciones |
 | `IOException` | Representa errores de entrada y salida |
-| `getMessage()` | Obtiene la descripción del error |
-
----
 
 ### 📄 Contenido del archivo generado
 
@@ -833,10 +832,6 @@ Maria,8.0
 Carlos,7.5
 ```
 
-Cada línea representa un registro independiente compuesto por
-el nombre del estudiante y su calificación, separados mediante
-una coma.
-
 ### 🧪 Prueba de escritorio
 
 | Iteración | Valor de linea | Condición | Acción |
@@ -845,14 +840,6 @@ una coma.
 | 2 | Maria,8.0 | Verdadera | Mostrar registro |
 | 3 | Carlos,7.5 | Verdadera | Mostrar registro |
 | 4 | null | Falsa | Finalizar lectura |
-
-### 🖥️ Resultado esperado en consola
-
-```text
-Antony,9.5
-Maria,8.0
-Carlos,7.5
-```
 
 ### 📊 Resumen de la ejecución esperada
 
@@ -889,42 +876,37 @@ Errores esperados
 
 ### 🛡️ Manejo de excepciones
 
-El manejo de excepciones permite controlar situaciones inesperadas
-que pueden presentarse durante la manipulación de archivos.
-
 | Posible problema | Consecuencia | Medida de control |
 |:---|:---|:---|
-| Archivo inexistente durante la lectura | Imposibilidad de recuperar información | Comprobar la ruta |
+| Archivo inexistente | Error de lectura | Comprobar la ruta |
 | Permisos insuficientes | Error de acceso | Verificar permisos |
-| Ruta incorrecta | Error de apertura | Validar el directorio |
+| Ruta incorrecta | Error de apertura | Validar directorio |
 | Espacio insuficiente | Error de escritura | Comprobar almacenamiento |
-| Recursos abiertos | Consumo innecesario de recursos | Utilizar try-with-resources |
+| Recursos abiertos | Consumo innecesario | Cierre automático |
 
 > [!IMPORTANT]
 > La instrucción `new FileWriter("estudiantes.txt")` reemplaza
 > el contenido anterior del archivo si este ya existe. Para
-> conservar los registros anteriores y agregar información
-> adicional se debe utilizar el modo de anexado.
+> conservar los registros anteriores se debe utilizar el modo
+> de anexado.
 
-> [!TIP]
-> El uso de try-with-resources permite cerrar automáticamente
-> los archivos al finalizar cada bloque, incluso cuando ocurre
-> una excepción durante su procesamiento.
+---
 
 ## 📊 Diferencias entre escritura y anexado
 
 | Operación | Código | Comportamiento |
 |:---|:---|:---|
-| Escritura | `new FileWriter("datos.txt")` | Reemplaza el contenido anterior |
-| Anexado | `new FileWriter("datos.txt", true)` | Conserva y agrega información |
+| Escritura | `new FileWriter("datos.txt")` | Reemplaza el contenido |
+| Anexado | `new FileWriter("datos.txt", true)` | Agrega información |
 | Lectura | `new FileReader("datos.txt")` | Recupera información |
-| Existencia | `archivo.exists()` | Comprueba la existencia del archivo |
-| Creación | `archivo.createNewFile()` | Crea físicamente un archivo nuevo |
+| Existencia | `archivo.exists()` | Comprueba la existencia |
+| Creación | `archivo.createNewFile()` | Crea un archivo nuevo |
 | Eliminación | `archivo.delete()` | Intenta eliminar el archivo |
 
-### 🧪 Caso práctico del taller de ficheros
+### 🧪 Caso práctico del taller
 
-Los ejercicios 8 y 9 del taller permiten comprobar cómo cambia la cantidad de registros dependiendo del modo de escritura utilizado.
+Los ejercicios 8 y 9 permiten comprobar cómo cambia la cantidad
+de registros dependiendo del modo de escritura utilizado.
 
 | Ejecución | Operación | Líneas anteriores | Líneas finales |
 |:---:|:---|---:|---:|
@@ -933,16 +915,17 @@ Los ejercicios 8 y 9 del taller permiten comprobar cómo cambia la cantidad de r
 | 3 | Agregar materias | 7 | 9 |
 | 4 | Sobrescribir materias | 9 | 5 |
 
-> [!IMPORTANT]
-> El modo de escritura seleccionado determina si la información existente se conserva o se reemplaza. Una elección incorrecta puede provocar la pérdida de registros anteriores.
-
 ---
 
 # 📊 Arreglos y procesamiento de datos
 
-Los arreglos permiten almacenar múltiples elementos del mismo tipo bajo un nombre común, utilizando posiciones numéricas denominadas índices.
+Los arreglos permiten almacenar múltiples elementos del mismo
+tipo bajo un nombre común, utilizando posiciones numéricas
+denominadas índices.
 
-Su utilización facilita la organización de información, la aplicación de operaciones repetitivas, el cálculo de estadísticas y la búsqueda de elementos.
+Su utilización facilita la organización de información, la
+aplicación de operaciones repetitivas, el cálculo de estadísticas
+y la búsqueda de elementos.
 
 ## 📌 Representación de un arreglo
 
@@ -967,7 +950,9 @@ int[] notas = {15, 8, 18, 11};
 | `notas[notas.length - 1]` | 11 |
 
 > [!WARNING]
-> Los índices de un arreglo comienzan en cero. Intentar acceder a una posición igual o superior a su longitud puede producir una excepción `ArrayIndexOutOfBoundsException`.
+> Los índices de un arreglo comienzan en cero. Intentar acceder
+> a una posición fuera de sus límites produce una excepción
+> ArrayIndexOutOfBoundsException.
 
 ---
 
@@ -1005,12 +990,22 @@ System.out.println("Menor: " + menor);
 
 ### 🧪 Prueba de escritorio
 
-| Iteración | Índice | Nota | Suma acumulada | Mayor | Menor |
+| Iteración | Índice | Nota | Suma | Mayor | Menor |
 |:---:|:---:|---:|---:|---:|---:|
 | 1 | 0 | 15 | 15 | 15 | 15 |
 | 2 | 1 | 8 | 23 | 15 | 8 |
 | 3 | 2 | 18 | 41 | 18 | 8 |
 | 4 | 3 | 11 | 52 | 18 | 8 |
+
+### 📐 Cálculo del promedio
+
+$$
+\text{Promedio} = \frac{15+8+18+11}{4}
+$$
+
+$$
+\text{Promedio} = \frac{52}{4}=13
+$$
 
 ### 📤 Resultados obtenidos
 
@@ -1047,16 +1042,17 @@ Nota mínima
 
 ## 🔎 Métodos de la clase Arrays
 
-La clase `java.util.Arrays` proporciona herramientas para realizar operaciones frecuentes sobre arreglos.
+La clase `java.util.Arrays` proporciona herramientas para
+realizar operaciones frecuentes sobre arreglos.
 
 | Método | Función |
 |:---|:---|
-| `Arrays.toString()` | Convertir el arreglo en una representación textual |
+| `Arrays.toString()` | Representar el arreglo como texto |
 | `Arrays.copyOf()` | Crear una copia del arreglo |
 | `Arrays.sort()` | Ordenar los elementos |
-| `Arrays.binarySearch()` | Buscar un elemento en un arreglo ordenado |
-| `Arrays.equals()` | Comparar el contenido de dos arreglos |
-| `Arrays.fill()` | Asignar un valor a los elementos |
+| `Arrays.binarySearch()` | Buscar en un arreglo ordenado |
+| `Arrays.equals()` | Comparar dos arreglos |
+| `Arrays.fill()` | Asignar valores a los elementos |
 
 ### Ejemplo de ordenamiento y búsqueda
 
@@ -1111,7 +1107,9 @@ Posicion del 14: 2
 ```
 
 > [!TIP]
-> La búsqueda binaria requiere que los datos estén ordenados según el criterio de búsqueda. Crear una copia permite conservar el orden original de los elementos.
+> La búsqueda binaria requiere que los datos estén ordenados.
+> Crear una copia permite conservar el orden original de los
+> elementos.
 
 ---
 
@@ -1121,9 +1119,13 @@ Posicion del 14: 2
 
 ## Introducción a la Programación Orientada a Objetos
 
-Como parte de las actividades de la unidad se realizó una exposición académica enfocada en la enseñanza de los fundamentos de Java y la programación orientada a objetos.
+Como parte de las actividades de la unidad se realizó una exposición
+académica enfocada en la enseñanza de los fundamentos de Java y
+la programación orientada a objetos.
 
-Esta actividad incluyó la planificación de contenidos, elaboración de material didáctico, preparación de ejercicios, desarrollo de evaluaciones y presentación de resultados.
+Esta actividad incluyó la planificación de contenidos, elaboración
+de material didáctico, preparación de ejercicios, desarrollo de
+evaluaciones y presentación de resultados.
 
 <table>
 <tr>
@@ -1169,7 +1171,7 @@ Colaboración entre objetos y desarrollo del reto de biblioteca.
 
 | Característica | Descripción |
 |:---|:---|
-| Tema | Introducción a la Programación Orientada a Objetos |
+| Tema | Introducción a la POO |
 | Lenguaje | Java |
 | Modalidad | Presencial |
 | Número de sesiones | 3 |
@@ -1200,20 +1202,22 @@ pie showData
 
 | Recurso | Contenido | Acceso |
 |:---|:---|:---:|
-| 📑 Documentación | Organización general de la exposición | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/README.md) |
-| 📅 Plan de estudio | Sílabo, objetivos y metodología | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/Plan%20de%20Estudio/README.md) |
-| 📚 Recursos de clase | Material didáctico de las sesiones | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/Recursos%20de%20Clase/README.md) |
-| 🧩 Ejercicios APE | Cinco ejercicios de aplicación | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/Recursos%20de%20Clase/Ejercicios%20Ape/README.md) |
+| 📑 Documentación | Organización general | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/README.md) |
+| 📅 Plan de estudio | Sílabo y metodología | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/Plan%20de%20Estudio/README.md) |
+| 📚 Recursos de clase | Material didáctico | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/Recursos%20de%20Clase/README.md) |
+| 🧩 Ejercicios APE | Ejercicios de aplicación | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Documentacion/Recursos%20de%20Clase/Ejercicios%20Ape/README.md) |
 | 📸 Evidencias | Instrumentos de evaluación | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Evidencias/README.md) |
 | 📝 Evaluaciones | Lecciones de Java y POO | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Evidencias/Evaluaciones/README.md) |
 | ✅ Resultados evaluativos | Evaluaciones resueltas | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Evidencias/Resultados%20Evaluativos/README.md) |
-| 📊 Resultados | Registro de evaluaciones y participaciones | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Resultados/README.md) |
+| 📊 Resultados | Registro de evaluaciones | [Abrir](14%20-%20T7%20Presentacion%20de%20Temas/Resultados/README.md) |
 
 ---
 
 # 📚 Programa Biblioteca
 
-El programa Biblioteca permite aplicar los conceptos de clases, objetos, atributos privados, getters, setters e instanciación mediante la creación de una biblioteca y diez objetos de tipo Libro.
+El programa Biblioteca permite aplicar los conceptos de clases,
+objetos, atributos privados, getters, setters e instanciación
+mediante la creación de una biblioteca y diez objetos de tipo Libro.
 
 ## 🏗️ Diagrama de clases
 
@@ -1268,7 +1272,11 @@ classDiagram
 - Presentación de resultados por consola.
 
 > [!NOTE]
-> El programa actual crea diez libros independientes desde el método principal. La clase Biblioteca dispone de una referencia individual a Libro que todavía no se asigna desde main. Una futura ampliación podría incorporar un arreglo o una lista para administrar el catálogo completo.
+> El programa actual crea diez libros independientes desde el
+> método principal. La clase Biblioteca dispone de una referencia
+> individual a Libro que todavía no se asigna desde main.
+> Una futura ampliación podría incorporar un arreglo o una lista
+> para administrar el catálogo completo.
 
 <div align="center">
 
@@ -1282,29 +1290,21 @@ classDiagram
 
 # 🏥 Proyecto Integrador — Dorotek
 
-<div align="center">
-
 ## Sistema de Historia Clínica Electrónica
 
 ### Agenda médica y atención mediante WhatsApp
 
-<img src="https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+Dorotek es un proyecto de software desarrollado por el Grupo 1
+para el Centro de Especialidades Médicas de la Sierra, ubicado
+en Ambato.
 
-</div>
+El proyecto reúne funcionalidades relacionadas con la administración
+de citas, gestión de pacientes, registro de información clínica y
+comunicación mediante un asistente de WhatsApp.
 
----
-
-## 📖 Descripción del proyecto
-
-Dorotek es un proyecto de software desarrollado por el Grupo 1 para el Centro de Especialidades Médicas de la Sierra, ubicado en Ambato.
-
-El proyecto reúne funcionalidades relacionadas con la administración de citas, gestión de pacientes, registro de información clínica y comunicación mediante un asistente de WhatsApp.
-
-Su desarrollo toma como referencia la especificación de requisitos elaborada durante la primera unidad, aplicando una metodología de trabajo basada en Scrum y organizada en seis sprints.
+Su desarrollo toma como referencia la especificación de requisitos
+elaborada durante la primera unidad, aplicando una metodología de
+trabajo basada en Scrum y organizada en seis sprints.
 
 ## 📊 Estadísticas del proyecto
 
@@ -1343,12 +1343,12 @@ Pruebas reportadas
 
 ```mermaid
 flowchart TD
-    A[👤 Paciente] --> B[💬 WhatsApp]
+    A[Paciente] --> B[WhatsApp]
     B --> C[Asistente de WhatsApp]
 
-    D[👨‍⚕️ Médico] --> E[Aplicación de escritorio]
-    F[👩‍💼 Recepción] --> E
-    G[👨‍💻 Administrador] --> E
+    D[Médico] --> E[Aplicación de escritorio]
+    F[Recepción] --> E
+    G[Administrador] --> E
 
     C --> H[Servidor Spring Boot]
     E --> H
@@ -1373,10 +1373,10 @@ flowchart TD
 
 | Componente | Archivos Java | Responsabilidad |
 |:---|---:|:---|
-| `dorotek-comun` | 52 | Modelos, validadores y estructuras compartidas |
-| `dorotek-servidor` | 69 | Servicios, persistencia y lógica del sistema |
+| `dorotek-comun` | 52 | Modelos y validadores compartidos |
+| `dorotek-servidor` | 69 | Servicios, persistencia y lógica |
 | `dorotek-escritorio` | 35 | Interfaz gráfica de escritorio |
-| `asistente-whatsapp` | 57 | Comunicación y gestión de conversaciones |
+| `asistente-whatsapp` | 57 | Comunicación y conversaciones |
 | **Total** | **213** | Código fuente y archivos de prueba |
 
 ---
@@ -1450,9 +1450,10 @@ flowchart TD
 
 ## 📈 Estado de las historias de usuario
 
-Según el informe final del proyecto, se evaluaron 24 historias de usuario correspondientes a la especificación original.
+Según el informe final del proyecto, se evaluaron 24 historias
+de usuario correspondientes a la especificación original.
 
-| Estado | Cantidad | Porcentaje aproximado |
+| Estado | Cantidad | Porcentaje |
 |:---|---:|---:|
 | 🟢 Completadas | 1 | 4,17 % |
 | 🟡 Parcialmente implementadas | 15 | 62,50 % |
@@ -1468,13 +1469,17 @@ pie showData
 ```
 
 > [!IMPORTANT]
-> El informe del equipo registra 33 pruebas automáticas aprobadas. Las funcionalidades pendientes se concentran principalmente en la operación sin conexión y los requisitos relacionados con ella. La aprobación de las pruebas realizadas no implica que todas las historias de usuario estén completas.
+> El informe del equipo registra 33 pruebas automáticas aprobadas.
+> Las funcionalidades pendientes se concentran principalmente en
+> la operación sin conexión y los requisitos relacionados con ella.
+> La aprobación de las pruebas realizadas no implica que todas
+> las historias de usuario estén completas.
 
 <div align="center">
 
 ### [🚀 Explorar el proyecto integrador Dorotek](16%20-%20P02%20Proyecto%20Final/README.md)
 
-[![Repositorio](https://img.shields.io/badge/Repositorio_Dorotek-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Doros-ia/Proyecto_Integrador_Clinica)
+[![Repositorio](https://img.shields.io/badge/Repositorio_Dorotek-181717?style=for-the-badge&logo=github)](https://github.com/Doros-ia/Proyecto_Integrador_Clinica)
 
 </div>
 
@@ -1492,17 +1497,17 @@ pie showData
 
 | Tecnología | Aplicación |
 |:---|:---|
-| ☕ Java | Programación orientada a objetos y desarrollo de aplicaciones |
+| ☕ Java | Programación orientada a objetos |
 | ⚙️ C++ | Implementación comparativa de algoritmos |
 | 🗃️ Git | Control de versiones |
-| 🐙 GitHub | Organización y colaboración en proyectos |
+| 🐙 GitHub | Organización y colaboración |
 | 💻 Visual Studio Code | Edición y ejecución de programas |
-| 🍃 Spring Boot | Desarrollo del servidor del proyecto integrador |
+| 🍃 Spring Boot | Desarrollo del servidor |
 | 🐘 PostgreSQL | Gestión de bases de datos |
-| 📦 Maven | Administración de dependencias y construcción |
-| 🖥️ JavaFX | Desarrollo de interfaces gráficas |
+| 📦 Maven | Administración de dependencias |
+| 🖥️ JavaFX | Interfaces gráficas |
 | 📄 Markdown | Documentación técnica |
-| 📊 PowerPoint | Presentación de contenidos académicos |
+| 📊 PowerPoint | Presentación de contenidos |
 
 ---
 
@@ -1512,25 +1517,27 @@ pie showData
 |:---|:---:|:---|
 | ☕ Código fuente | `.java` | Implementación de programas |
 | 📄 Informes | `.pdf` | Documentación académica |
-| 📦 Proyectos comprimidos | `.zip` | Ejercicios y proyectos completos |
-| 📊 Material didáctico | `.pdf` | Presentaciones y recursos de exposición |
-| 📝 Evaluaciones | `.pdf` | Lecciones y actividades evaluativas |
-| 📖 Documentación | `.md` | Explicación de actividades y proyectos |
+| 📦 Proyectos comprimidos | `.zip` | Ejercicios y proyectos |
+| 📊 Material didáctico | `.pdf` | Recursos de exposición |
+| 📝 Evaluaciones | `.pdf` | Lecciones y actividades |
+| 📖 Documentación | `.md` | Explicación de los proyectos |
 
 ---
 
 ## 🧪 Registro de comprobaciones
 
-Durante la preparación de la documentación se revisaron los archivos disponibles y se ejecutaron los programas independientes de Java correspondientes a APE 4 y al taller de Biblioteca.
+Durante la preparación de la documentación se revisaron los
+archivos disponibles y se ejecutaron los programas independientes
+de Java correspondientes a APE 4 y al taller de Biblioteca.
 
 | Material | Comprobación realizada |
 |:---|:---|
 | APE 4 | Compilación y ejecución de 18 programas Java |
 | APE 5 | Revisión de los diez ejercicios documentados |
-| APE 6 | Análisis de las pruebas de escritorio y resultados |
-| Programa Biblioteca | Compilación y ejecución de MainTaller |
-| Exposición | Revisión de materiales, lecciones y resultados |
-| Proyecto Dorotek | Inspección del informe y estructura del código fuente |
+| APE 6 | Análisis de pruebas de escritorio |
+| Programa Biblioteca | Ejecución de MainTaller |
+| Exposición | Revisión de materiales y lecciones |
+| Proyecto Dorotek | Inspección del informe y código fuente |
 
 | Entorno | Programas ejecutados |
 |:---|---:|
@@ -1539,7 +1546,9 @@ Durante la preparación de la documentación se revisaron los archivos disponibl
 | **Total** | **19** |
 
 > [!NOTE]
-> Las pruebas correspondientes a Dorotek proceden del informe presentado por el equipo de desarrollo. No forman parte de las 19 ejecuciones independientes indicadas en esta sección.
+> Las pruebas correspondientes a Dorotek proceden del informe
+> presentado por el equipo de desarrollo y se contabilizan
+> independientemente de las 19 ejecuciones anteriores.
 
 ---
 
@@ -1551,7 +1560,8 @@ Durante la preparación de la documentación se revisaron los archivos disponibl
 
 ### 🧩 Clases y objetos
 
-Conjunto de dieciocho ejercicios que permiten comprender los fundamentos de la programación orientada a objetos.
+Conjunto de dieciocho ejercicios que permiten comprender los
+fundamentos de la programación orientada a objetos.
 
 **Conceptos principales**
 
@@ -1568,7 +1578,8 @@ Conjunto de dieciocho ejercicios que permiten comprender los fundamentos de la p
 
 ### 📂 Taller de ficheros
 
-Desarrollo de programas destinados a administrar información almacenada en archivos de texto.
+Desarrollo de programas destinados a administrar información
+almacenada en archivos de texto.
 
 **Conceptos principales**
 
@@ -1588,7 +1599,8 @@ Desarrollo de programas destinados a administrar información almacenada en arch
 
 ### 📊 Arreglos y algoritmos
 
-Procesamiento de conjuntos de información mediante recorridos, búsquedas y cálculos estadísticos.
+Procesamiento de conjuntos de información mediante recorridos,
+búsquedas y cálculos estadísticos.
 
 **Conceptos principales**
 
@@ -1605,7 +1617,8 @@ Procesamiento de conjuntos de información mediante recorridos, búsquedas y cá
 
 ### 🏥 Dorotek
 
-Proyecto integrador destinado a la gestión de información clínica, administrativa y de citas.
+Proyecto integrador destinado a la gestión de información clínica,
+administrativa y de citas.
 
 **Conceptos principales**
 
@@ -1627,9 +1640,7 @@ Proyecto integrador destinado a la gestión de información clínica, administra
 
 ## 🏆 Aprendizajes alcanzados
 
-### 📋 Temas trabajados durante la unidad
-
-#### 🧩 Programación orientada a objetos
+### 🧩 Programación orientada a objetos
 
 - [x] Introducción a la programación orientada a objetos.
 - [x] Declaración de clases.
@@ -1644,7 +1655,7 @@ Proyecto integrador destinado a la gestión de información clínica, administra
 - [x] Fundamentos de encapsulamiento.
 - [x] Introducción a los cuatro pilares de la POO.
 
-#### 📂 Manejo de archivos
+### 📂 Manejo de archivos
 
 - [x] Fundamentos de almacenamiento.
 - [x] Identificación de rutas.
@@ -1656,7 +1667,7 @@ Proyecto integrador destinado a la gestión de información clínica, administra
 - [x] Manejo de excepciones.
 - [x] Validación de registros.
 
-#### 📊 Estructuras de datos
+### 📊 Estructuras de datos
 
 - [x] Creación de arreglos.
 - [x] Acceso mediante índices.
@@ -1669,7 +1680,7 @@ Proyecto integrador destinado a la gestión de información clínica, administra
 - [x] Cálculos de máximos y mínimos.
 - [x] Uso de java.util.Arrays.
 
-#### 🤝 Desarrollo académico y profesional
+### 🤝 Desarrollo académico y profesional
 
 - [x] Trabajo colaborativo.
 - [x] Organización de repositorios.
@@ -1678,22 +1689,37 @@ Proyecto integrador destinado a la gestión de información clínica, administra
 - [x] Diseño de evaluaciones.
 - [x] Documentación técnica.
 - [x] Análisis de requisitos.
-- [x] Introducción al desarrollo de software mediante Scrum.
+- [x] Introducción a Scrum.
 - [x] Participación en un proyecto integrador.
 
 ---
 
 ## 📝 Conclusiones
 
-La segunda unidad permitió ampliar los conocimientos adquiridos durante el primer parcial mediante la incorporación de nuevas herramientas para la organización y procesamiento de información.
+La segunda unidad permitió ampliar los conocimientos adquiridos
+durante el primer parcial mediante la incorporación de herramientas
+para la organización y procesamiento de información.
 
-La programación orientada a objetos facilitó la representación de entidades del mundo real mediante clases, atributos y métodos, permitiendo comprender cómo diferentes objetos pueden interactuar para resolver problemas de mayor complejidad.
+La programación orientada a objetos facilitó la representación de
+entidades del mundo real mediante clases, atributos y métodos,
+permitiendo comprender cómo diferentes objetos pueden interactuar
+para resolver problemas de mayor complejidad.
 
-El manejo de ficheros permitió comprender la importancia de conservar información después de finalizar la ejecución de un programa. Por otra parte, el estudio de arreglos permitió desarrollar habilidades relacionadas con el almacenamiento, búsqueda, organización y análisis de conjuntos de datos.
+El manejo de ficheros permitió comprender la importancia de conservar
+información después de finalizar la ejecución de un programa.
+Por otra parte, el estudio de arreglos permitió desarrollar
+habilidades relacionadas con el almacenamiento, búsqueda,
+organización y análisis de conjuntos de datos.
 
-Las actividades de exposición fortalecieron la capacidad de explicar conceptos técnicos, preparar recursos educativos y comunicar soluciones de programación de manera organizada.
+Las actividades de exposición fortalecieron la capacidad de explicar
+conceptos técnicos, preparar recursos educativos y comunicar
+soluciones de programación de manera organizada.
 
-Finalmente, el desarrollo del proyecto integrador Dorotek permitió conocer la relación entre los fundamentos de programación y otras áreas de la ingeniería de software, como la arquitectura de sistemas, gestión de bases de datos, análisis de requisitos, trabajo colaborativo y pruebas de software.
+Finalmente, el desarrollo del proyecto integrador Dorotek permitió
+conocer la relación entre los fundamentos de programación y otras
+áreas de la ingeniería de software, como la arquitectura de sistemas,
+gestión de bases de datos, análisis de requisitos, trabajo
+colaborativo y pruebas de software.
 
 ---
 
@@ -1745,7 +1771,7 @@ Universidad Técnica de Ambato
 
 Ambato - Ecuador 🇪🇨
 
-[![GitHub](https://img.shields.io/badge/GitHub-Antony_Casillas-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/antonycasillas777-cloud)
+[![GitHub](https://img.shields.io/badge/GitHub-Antony_Casillas-181717?style=for-the-badge&logo=github)](https://github.com/antonycasillas777-cloud)
 
 ---
 
@@ -1753,6 +1779,6 @@ Ambato - Ecuador 🇪🇨
 
 *Cada problema resuelto representa un nuevo paso en el aprendizaje de la ingeniería de software.*
 
-[⬆️ Volver al inicio](#-unidad-2)
+[⬆️ Volver al inicio](#inicio)
 
 </div>
