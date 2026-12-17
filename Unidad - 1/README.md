@@ -495,13 +495,85 @@ Se desea obtener el promedio de cinco estudiantes y determinar cuántos alcanzan
 
 ### 📐 Fórmulas aplicadas
 
+Para obtener los resultados académicos se utilizan operaciones
+matemáticas que permiten determinar el promedio general del curso
+y el porcentaje de estudiantes aprobados y reprobados.
+
+#### 🔹 1. Cálculo del promedio general
+
+El promedio se obtiene mediante la suma de todas las calificaciones
+dividida entre la cantidad de estudiantes registrados.
+
 $$
-Promedio = \\frac{8+6+9+10+7}{5}=8
+\text{Promedio} = \frac{\sum_{i=1}^{n} x_i}{n}
+$$
+
+**Aplicación con los datos del ejercicio**
+
+$$
+\text{Promedio} = \frac{8+6+9+10+7}{5}
 $$
 
 $$
-Porcentaje\\ de\\ aprobados = \\frac{4}{5}\\times100=80\\%
+\text{Promedio} = \frac{40}{5} = 8
 $$
+
+#### 🔹 2. Porcentaje de estudiantes aprobados
+
+Se divide la cantidad de estudiantes aprobados entre el total
+de estudiantes y se multiplica el resultado por cien.
+
+$$
+\text{Porcentaje de aprobados} = \frac{\text{Aprobados}}{\text{Total de estudiantes}} \times 100
+$$
+
+$$
+\text{Aprobados} = \frac{4}{5} \times 100 = 80\%
+$$
+
+#### 🔹 3. Porcentaje de estudiantes reprobados
+
+Se determina la proporción de estudiantes que obtuvieron una
+calificación inferior a siete puntos.
+
+$$
+\text{Porcentaje de reprobados} = \frac{\text{Reprobados}}{\text{Total de estudiantes}} \times 100
+$$
+
+$$
+\text{Reprobados} = \frac{1}{5} \times 100 = 20\%
+$$
+
+#### 🔹 4. Comprobación de resultados
+
+La suma de los porcentajes de estudiantes aprobados y reprobados
+debe representar la totalidad del curso.
+
+$$
+80\% + 20\% = 100\%
+$$
+
+| Indicador | Operación | Resultado |
+|:---|:---:|---:|
+| Suma de calificaciones | 8 + 6 + 9 + 10 + 7 | 40 |
+| Promedio general | 40 ÷ 5 | 8,00 |
+| Estudiantes aprobados | 4 ÷ 5 × 100 | 80 % |
+| Estudiantes reprobados | 1 ÷ 5 × 100 | 20 % |
+| Comprobación | 80 % + 20 % | 100 % |
+
+### 📈 Representación gráfica
+
+~~~mermaid
+pie showData
+    title Rendimiento académico del curso
+    "Estudiantes aprobados" : 4
+    "Estudiantes reprobados" : 1
+~~~
+
+> [!NOTE]
+> El 80 % de los estudiantes alcanzó la calificación mínima de
+> aprobación, mientras que el 20 % obtuvo una calificación inferior
+> a siete puntos. El promedio general del curso fue de 8 sobre 10.
 
 ### 📊 Resultados
 
