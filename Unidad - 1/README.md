@@ -1,8 +1,11 @@
+<a id="inicio"></a>
+
+# 🚀 UNIDAD 1
+## Algoritmos y Lógica de Programación
+
 **Universidad Técnica de Ambato**
 
 *Facultad de Ingeniería en Sistemas, Electrónica e Industrial*
-
-</div>
 
 ---
 
@@ -18,6 +21,7 @@
 | 📖 Nivel | Primer Semestre |
 | 🏷️ Paralelo | B |
 | 📅 Periodo académico | Julio - Diciembre 2026 |
+| 📘 Unidad | Primera Unidad |
 | 💻 Lenguajes | Java y C++ |
 
 ---
@@ -58,6 +62,7 @@
 [🎯 Objetivos](#objetivos) •
 [📚 Actividades](#actividades) •
 [🧩 Ejercicios](#ejercicios) •
+[💻 Fundamentos](#fundamentos) •
 [🔬 Comparaciones](#comparaciones) •
 [🏆 Aprendizajes](#aprendizajes)
 
@@ -67,14 +72,29 @@
 
 ## 📖 Introducción
 
-Esta unidad reúne las prácticas, tareas, investigaciones y proyectos desarrollados durante el primer parcial de la asignatura de **Algoritmos y Lógica de Programación**.
+La primera unidad de la asignatura de Algoritmos y Lógica de
+Programación reúne las prácticas, investigaciones, talleres y
+proyectos desarrollados durante el primer parcial de la carrera
+de Ingeniería en Software.
 
-A través de diferentes problemas académicos y situaciones de la vida cotidiana, se aplican los fundamentos de la programación mediante el análisis de problemas, diseño de algoritmos, elaboración de diagramas de flujo, implementación de código y comprobación de resultados.
+El propósito fundamental de esta unidad consiste en desarrollar
+el pensamiento computacional y fortalecer la capacidad de analizar
+problemas mediante la construcción de soluciones algorítmicas.
 
-El desarrollo progresivo de los ejercicios permite avanzar desde operaciones matemáticas básicas hasta sistemas que incorporan múltiples decisiones, validaciones, estructuras repetitivas, almacenamiento de información y generación de reportes.
+Durante el desarrollo de las actividades se aplican conceptos
+relacionados con variables, tipos de datos, operadores, estructuras
+condicionales, estructuras repetitivas, arreglos y mecanismos de
+validación.
+
+Cada ejercicio permite comprender cómo transformar una situación
+de la vida cotidiana en una secuencia ordenada de instrucciones
+que pueda ser interpretada y ejecutada por una computadora.
 
 > [!IMPORTANT]
-> Cada actividad busca fortalecer el razonamiento lógico, la capacidad de resolver problemas y la comprensión del funcionamiento interno de los algoritmos mediante Java y C++.
+> Los ejercicios de esta unidad permiten desarrollar las bases
+> necesarias para comprender posteriormente la programación
+> orientada a objetos, las estructuras de datos y el desarrollo
+> de aplicaciones informáticas.
 
 ---
 
@@ -82,22 +102,27 @@ El desarrollo progresivo de los ejercicios permite avanzar desde operaciones mat
 
 ## 🎯 Objetivos de aprendizaje
 
-### 🎯 Objetivo general
+### Objetivo general
 
-Desarrollar habilidades de pensamiento computacional mediante el diseño, implementación y análisis de algoritmos que permitan solucionar problemas utilizando los fundamentos de la programación estructurada.
+Desarrollar habilidades de razonamiento lógico mediante el diseño,
+implementación y análisis de algoritmos que permitan resolver
+problemas utilizando los fundamentos de la programación estructurada.
 
-### 📌 Objetivos específicos
+### Objetivos específicos
 
 - Comprender la evolución de los lenguajes de programación.
-- Identificar las entradas, procesos y salidas de un problema.
+- Identificar entradas, procesos y salidas de un algoritmo.
+- Utilizar variables y constantes correctamente.
 - Aplicar operadores aritméticos, relacionales y lógicos.
 - Implementar estructuras de selección simples y múltiples.
-- Utilizar estructuras de repetición según las necesidades del problema.
+- Utilizar estructuras repetitivas.
 - Desarrollar mecanismos de validación de datos.
-- Aplicar contadores, acumuladores, arreglos y matrices.
-- Diseñar diagramas de flujo y pruebas de escritorio.
-- Comparar implementaciones realizadas en Java y C++.
-- Documentar y organizar los proyectos mediante GitHub.
+- Aplicar contadores y acumuladores.
+- Introducir el manejo de arreglos y matrices.
+- Elaborar diagramas de flujo.
+- Realizar pruebas de escritorio.
+- Comparar implementaciones en Java y C++.
+- Documentar los proyectos mediante GitHub.
 
 ---
 
@@ -113,7 +138,8 @@ Desarrollar habilidades de pensamiento computacional mediante el diseño, implem
 - Descomposición de situaciones.
 - Identificación de patrones.
 - Resolución matemática.
-- Diseño de soluciones.
+- Diseño de algoritmos.
+- Interpretación de resultados.
 
 </td>
 <td width="50%" valign="top">
@@ -124,7 +150,8 @@ Desarrollar habilidades de pensamiento computacional mediante el diseño, implem
 - Manejo de operadores.
 - Estructuras condicionales.
 - Ciclos repetitivos.
-- Métodos y arreglos.
+- Arreglos y matrices.
+- Programación estructurada.
 
 </td>
 </tr>
@@ -139,6 +166,7 @@ Desarrollar habilidades de pensamiento computacional mediante el diseño, implem
 - Pruebas de escritorio.
 - Comprobación de resultados.
 - Evaluación de casos límite.
+- Corrección de algoritmos.
 
 </td>
 <td width="50%" valign="top">
@@ -150,6 +178,7 @@ Desarrollar habilidades de pensamiento computacional mediante el diseño, implem
 - Creación de infografías.
 - Organización de repositorios.
 - Documentación Markdown.
+- Presentación de evidencias.
 
 </td>
 </tr>
@@ -159,24 +188,26 @@ Desarrollar habilidades de pensamiento computacional mediante el diseño, implem
 
 ## ⚙️ Metodología de desarrollo
 
-Para resolver los ejercicios se aplica un proceso organizado que permite comprender el problema antes de comenzar su implementación.
+Para resolver los ejercicios se utiliza una metodología organizada
+que permite comprender el problema, diseñar una solución y comprobar
+su funcionamiento antes de considerar finalizada la actividad.
 
 ```mermaid
 flowchart TD
-    A[📖 Lectura del problema] --> B[🔍 Análisis de requisitos]
-    B --> C[📥 Identificación de entradas]
-    C --> D[🧠 Diseño del algoritmo]
-    D --> E[📊 Diagrama de flujo]
-    E --> F[💻 Implementación]
-    F --> G[☕ Java]
-    F --> H[⚙️ C++]
-    G --> I[🧪 Pruebas de ejecución]
+    A[Lectura del problema] --> B[Análisis de requisitos]
+    B --> C[Identificación de entradas]
+    C --> D[Diseño del algoritmo]
+    D --> E[Diagrama de flujo]
+    E --> F[Implementación]
+    F --> G[Java]
+    F --> H[C++]
+    G --> I[Pruebas de ejecución]
     H --> I
     I --> J{¿Resultados correctos?}
-    J -->|No| K[🐞 Corrección de errores]
+    J -->|No| K[Corrección de errores]
     K --> F
-    J -->|Sí| L[📄 Documentación final]
-    L --> M[📂 Organización en GitHub]
+    J -->|Sí| L[Documentación final]
+    L --> M[Organización en GitHub]
 
     style A fill:#1565C0,color:#fff
     style D fill:#6A1B9A,color:#fff
@@ -186,14 +217,22 @@ flowchart TD
     style M fill:#2E7D32,color:#fff
 ```
 
-### Modelo de entrada, proceso y salida
+### 📥 Modelo de entrada, proceso y salida
 
-| 📥 Entrada | ⚙️ Proceso | 📤 Salida |
+| Entrada | Proceso | Salida |
 |:---:|:---:|:---:|
-| Información proporcionada por el usuario | Operaciones y decisiones del algoritmo | Resultados obtenidos |
+| Datos proporcionados por el usuario | Operaciones y decisiones | Resultados obtenidos |
 | Datos numéricos | Cálculos matemáticos | Valores calculados |
 | Cadenas de texto | Validación y clasificación | Mensajes informativos |
 | Opciones de menú | Estructuras de control | Reportes y estadísticas |
+
+### Ejemplo de aplicación
+
+| Etapa | Sistema de calificaciones |
+|:---|:---|
+| 📥 Entrada | Nombre y calificaciones |
+| ⚙️ Proceso | Suma, promedio y clasificación |
+| 📤 Salida | Promedio y estado académico |
 
 ---
 
@@ -205,32 +244,32 @@ flowchart TD
 
 | N.º | Actividad | Contenido principal | Acceso |
 |:---:|:---|:---|:---:|
-| 01 | Lenguajes de programación | Historia, evolución y paradigmas | [📂 Abrir](01%20-%20SwApe%20Lenguajes%20de%20Programacion/README.md) |
-| 02 | Estructuras de selección | Condiciones, validaciones y decisiones | [📂 Abrir](02%20-%20SwApe%20Estructuras%20de%20Seleccion/README.md) |
-| 03 | Estructuras de repetición | Ciclos, acumuladores y contadores | [📂 Abrir](03%20-%20SwApe%20Estructuras%20de%20Repeticion/README.md) |
+| APE 1 | Lenguajes de programación | Historia, evolución y paradigmas | [📂 Abrir](01%20-%20SwApe%20Lenguajes%20de%20Programacion/README.md) |
+| APE 2 | Estructuras de selección | Condiciones y validaciones | [📂 Abrir](02%20-%20SwApe%20Estructuras%20de%20Seleccion/README.md) |
+| APE 3 | Estructuras de repetición | Ciclos y acumuladores | [📂 Abrir](03%20-%20SwApe%20Estructuras%20de%20Repeticion/README.md) |
 
 ### 🟩 Tareas de programación
 
 | N.º | Actividad | Contenido principal | Acceso |
 |:---:|:---|:---|:---:|
-| T1 | Programa Cafetería | Operaciones, descuentos y pagos | [📂 Abrir](04%20-%20T1%20Programa%20Cafeteria/README.md) |
+| T1 | Programa Cafetería | Operaciones y descuentos | [📂 Abrir](04%20-%20T1%20Programa%20Cafeteria/README.md) |
 | T2 | Cine Campus | Promociones y facturación | [📂 Abrir](05%20-%20T2%20Programa%20Cine%20Campus/README.md) |
-| T3 | Parqueadero Universitario | Tarifas, roles y recargos | [📂 Abrir](06%20-%20T3%20Programa%20Parqueadero%20Univ/README.md) |
-| T4 | Estructuras de selección | Diez problemas de toma de decisiones | [📂 Abrir](07%20-%20T4%20Estructuras%20de%20Seleccion/README.md) |
-| T5 | Estructuras de control | Diez problemas de control y repetición | [📂 Abrir](08%20-%20T5%20Estructuras%20de%20Control/README.md) |
+| T3 | Parqueadero Universitario | Tarifas y recargos | [📂 Abrir](06%20-%20T3%20Programa%20Parqueadero%20Univ/README.md) |
+| T4 | Estructuras de selección | Diez problemas de decisiones | [📂 Abrir](07%20-%20T4%20Estructuras%20de%20Seleccion/README.md) |
+| T5 | Estructuras de control | Diez problemas de repetición | [📂 Abrir](08%20-%20T5%20Estructuras%20de%20Control/README.md) |
 
 ### 🟨 Evidencias académicas
 
 | N.º | Actividad | Descripción | Acceso |
 |:---:|:---|:---|:---:|
 | T6 | Evidencias de trabajo | Manejo de GitHub y bloc de notas | [📂 Abrir](09%20-%20T6%20Evidencias%20Trabajo%20Clases/README.md) |
-| T7 | Participación en clase | Registro de participaciones académicas | [📂 Abrir](10%20-%20T7%20Participacion%20en%20Clase/README.md) |
+| T7 | Participación en clase | Registro de participaciones | [📂 Abrir](10%20-%20T7%20Participacion%20en%20Clase/README.md) |
 
 ### 🟪 Proyecto integrador
 
 | N.º | Proyecto | Descripción | Acceso |
 |:---:|:---|:---|:---:|
-| P01 | Historia Clínica Electrónica | Análisis de requisitos, planificación y metodología Scrum | [🚀 Explorar](11%20-%20P01%20Proyecto%20Integrador/README.md) |
+| P01 | Historia Clínica Electrónica | Requisitos y planificación mediante Scrum | [🚀 Explorar](11%20-%20P01%20Proyecto%20Integrador/README.md) |
 
 ---
 
@@ -239,7 +278,8 @@ flowchart TD
 ## 🧩 Catálogo de ejercicios
 
 > [!TIP]
-> Selecciona cualquiera de los siguientes bloques para desplegar los ejercicios correspondientes y acceder directamente a su documentación.
+> Selecciona los siguientes bloques para desplegar los ejercicios
+> correspondientes y acceder directamente a su documentación.
 
 <details>
 <summary><b>🔵 APE 2 — Estructuras de selección · 3 ejercicios</b></summary>
@@ -262,15 +302,15 @@ flowchart TD
 | N.º | Ejercicio | Conceptos aplicados | Acceso |
 |:---:|:---|:---|:---:|
 | 01 | Promedio de calificaciones | Promedios y extremos | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%201/README.md) |
-| 02 | Clasificación de edades | Centinelas y categorías | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%202/README.md) |
+| 02 | Clasificación de edades | Centinelas | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%202/README.md) |
 | 03 | Calculadora con menú | Switch y operaciones | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%203/README.md) |
 | 04 | Tabla de multiplicar | Ciclo for | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%204/README.md) |
-| 05 | Sistema de saldo | Transacciones y validaciones | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%205/README.md) |
-| 06 | Estadísticas de calificaciones | Porcentajes y conteos | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%206/README.md) |
-| 07 | Venta de entradas | Acumulación de ingresos | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%207/README.md) |
+| 05 | Sistema de saldo | Transacciones simuladas | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%205/README.md) |
+| 06 | Estadísticas de calificaciones | Porcentajes | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%206/README.md) |
+| 07 | Venta de entradas | Acumuladores | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%207/README.md) |
 | 08 | Registro de vehículos | Tarifas y clasificación | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%208/README.md) |
-| 09 | Control de asistencia | Ciclos anidados y arreglos | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%209/README.md) |
-| 10 | Sistema de ventas | Estadísticas y acumuladores | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%2010/README.md) |
+| 09 | Control de asistencia | Ciclos anidados | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%209/README.md) |
+| 10 | Sistema de ventas | Estadísticas | [📖 Ver](03%20-%20SwApe%20Estructuras%20de%20Repeticion/Ejercicio%20-%2010/README.md) |
 
 </details>
 
@@ -281,8 +321,8 @@ flowchart TD
 
 | N.º | Ejercicio | Conceptos aplicados | Acceso |
 |:---:|:---|:---|:---:|
-| 01 | Cine Campus | Promociones, descuentos y pagos | [📖 Ver](05%20-%20T2%20Programa%20Cine%20Campus/Ejercicio%20Documentacion/README.md) |
-| 02 | Parqueadero universitario | Tarifas, recargos y roles | [📖 Ver](06%20-%20T3%20Programa%20Parqueadero%20Univ/Ejercicio%20Documentacion/README.md) |
+| 01 | Cine Campus | Promociones y pagos | [📖 Ver](05%20-%20T2%20Programa%20Cine%20Campus/Ejercicio%20Documentacion/README.md) |
+| 02 | Parqueadero universitario | Tarifas y recargos | [📖 Ver](06%20-%20T3%20Programa%20Parqueadero%20Univ/Ejercicio%20Documentacion/README.md) |
 
 </details>
 
@@ -294,13 +334,13 @@ flowchart TD
 | N.º | Ejercicio | Conceptos aplicados | Acceso |
 |:---:|:---|:---|:---:|
 | 01 | Clasificación de calificaciones | Rangos académicos | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%201/README.md) |
-| 02 | Tabla de multiplicar | Selección de recorridos | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%202/README.md) |
+| 02 | Tabla de multiplicar | Recorridos | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%202/README.md) |
 | 03 | Cajero automático | Límites y saldos | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%203/README.md) |
 | 04 | Control de intentos | Condiciones lógicas | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%204/README.md) |
 | 05 | Venta de entradas de cine | Descuentos por edad | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%205/README.md) |
-| 06 | Registro de temperaturas | Rangos y estadísticas | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%206/README.md) |
+| 06 | Registro de temperaturas | Estadísticas | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%206/README.md) |
 | 07 | Estacionamiento universitario | Tarifas y descuentos | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%207/README.md) |
-| 08 | Procesamiento estadístico | Signos y divisibilidad | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%208/README.md) |
+| 08 | Procesamiento estadístico | Divisibilidad | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%208/README.md) |
 | 09 | Facturación de cafetería | Descuentos escalonados | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%209/README.md) |
 | 10 | Sistema académico integrador | Registros y búsquedas | [📖 Ver](07%20-%20T4%20Estructuras%20de%20Seleccion/Ejercicio%20-%2010/README.md) |
 
@@ -315,9 +355,9 @@ flowchart TD
 |:---:|:---|:---|:---:|
 | 01 | Control de calificaciones | Máximos y mínimos | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%201/README.md) |
 | 02 | Tablas configurables | Ciclos anidados | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%202/README.md) |
-| 03 | Serie de números pares | Secuencias numéricas | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%203/README.md) |
-| 04 | Cajero con movimientos | Historial y acumuladores | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%204/README.md) |
-| 05 | Registro de estacionamiento | Recaudación y promedios | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%205/README.md) |
+| 03 | Serie de números pares | Secuencias | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%203/README.md) |
+| 04 | Cajero con movimientos | Acumuladores | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%204/README.md) |
+| 05 | Registro de estacionamiento | Recaudación | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%205/README.md) |
 | 06 | Triángulos y patrones | Filas y columnas | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%206/README.md) |
 | 07 | Control de ventas | Validación y estadísticas | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%207/README.md) |
 | 08 | Detector de errores | Depuración de ciclos | [📖 Ver](08%20-%20T5%20Estructuras%20de%20Control/Ejercicio%20-%208/README.md) |
@@ -343,22 +383,27 @@ pie showData
 
 ---
 
-## 💡 Fundamentos de programación aplicados
+<a id="fundamentos"></a>
 
-### 🔹 Estructuras de control
+# 💻 Fundamentos de programación
 
-| Estructura | Función | Aplicación en la unidad |
+## 🔹 Estructuras de control
+
+Las estructuras de control permiten modificar el orden de ejecución
+de las instrucciones de un programa mediante decisiones y repeticiones.
+
+| Estructura | Función | Aplicación |
 |:---|:---|:---|
 | `if` | Evaluar una condición | Validación de edades |
-| `if - else` | Seleccionar entre dos alternativas | Aprobación de estudiantes |
+| `if - else` | Seleccionar dos alternativas | Aprobación académica |
 | `else if` | Evaluar múltiples condiciones | Clasificación de notas |
 | `switch` | Seleccionar una opción | Menús interactivos |
 | `for` | Repetir una cantidad determinada | Tablas de multiplicar |
 | `while` | Repetir mientras se cumpla una condición | Registro de edades |
 | `do-while` | Ejecutar al menos una vez | Validación de entradas |
-| Ciclos anidados | Repetir recorridos internos | Triángulos y asistencia |
+| Ciclos anidados | Recorridos internos | Triángulos y asistencia |
 
-### 🔹 Tipos de datos
+## 🔹 Tipos de datos
 
 | Tipo | Descripción | Ejemplo |
 |:---|:---|:---|
@@ -366,24 +411,51 @@ pie showData
 | `double` | Números decimales | Precios y promedios |
 | `String` / `string` | Cadenas de texto | Nombre del estudiante |
 | `boolean` / `bool` | Valores lógicos | Estado de una operación |
-| Arreglos | Colecciones de elementos | Asistencias |
-| Matrices | Información organizada en filas y columnas | Registro de vehículos |
+| `char` | Caracteres individuales | Inicial de un nombre |
+| Arreglos | Colecciones de elementos | Calificaciones |
+| Matrices | Información en filas y columnas | Registro de vehículos |
 
-### 🔹 Operadores utilizados
+## 🔹 Operadores utilizados
 
 | Categoría | Operadores | Aplicación |
 |:---|:---|:---|
 | Aritméticos | `+` `-` `*` `/` `%` | Cálculos matemáticos |
-| Relacionales | `>` `<` `>=` `<=` `==` `!=` | Comparación de valores |
+| Relacionales | `>` `<` `>=` `<=` `==` `!=` | Comparaciones |
 | Lógicos | `&&` `\|\|` `!` | Combinación de condiciones |
 | Asignación | `=` `+=` `-=` | Actualización de variables |
-| Incremento | `++` `--` | Control de iteraciones |
+| Incremento y decremento | `++` `--` | Control de iteraciones |
 
 ---
 
-## 💻 Comparación entre Java y C++
+## 🔄 Funcionamiento de una estructura condicional
 
-Durante el desarrollo de la unidad se utilizan dos lenguajes de programación para implementar soluciones algorítmicas equivalentes y comprender sus diferencias sintácticas.
+```mermaid
+flowchart TD
+    A[Inicio] --> B[Ingresar calificación]
+    B --> C{¿Está entre 0 y 10?}
+    C -->|No| D[Mostrar error]
+    D --> B
+    C -->|Sí| E{¿Nota mayor o igual a 7?}
+    E -->|Sí| F[Aprobado]
+    E -->|No| G[Reprobado]
+    F --> H[Fin]
+    G --> H
+
+    style A fill:#1565C0,color:#fff
+    style C fill:#F9A825,color:#000
+    style E fill:#F9A825,color:#000
+    style F fill:#2E7D32,color:#fff
+    style G fill:#C62828,color:#fff
+    style H fill:#1565C0,color:#fff
+```
+
+---
+
+## ☕ Comparación entre Java y C++
+
+Durante la unidad se utilizan ambos lenguajes para desarrollar
+soluciones algorítmicas equivalentes y comprender sus diferencias
+sintácticas.
 
 <table>
 <tr>
@@ -447,11 +519,13 @@ int main() {
 | Salida de datos | `System.out.println()` | `cout` |
 | Cadenas de texto | `String` | `string` |
 | Valores lógicos | `boolean` | `bool` |
-| Método o función principal | `public static void main` | `int main()` |
+| Punto de entrada | `public static void main` | `int main()` |
 | Ejecución habitual | Máquina virtual de Java | Ejecutable nativo |
 
 > [!NOTE]
-> Ambos ejemplos utilizan el mismo algoritmo. La suma comienza en cero y acumula los números del uno al cinco hasta obtener quince.
+> Ambos programas implementan el mismo algoritmo. La variable suma
+> comienza en cero y acumula los números del uno al cinco hasta
+> obtener quince.
 
 ---
 
@@ -459,12 +533,13 @@ int main() {
 
 ### Cálculo del promedio de calificaciones
 
-Se desea obtener el promedio de cinco estudiantes y determinar cuántos alcanzan una calificación mínima de siete puntos.
+Se desea obtener el promedio de cinco estudiantes y determinar
+cuántos alcanzan una calificación mínima de siete puntos.
 
 ### 📥 Datos de entrada
 
 | Estudiante | Calificación |
-|:---:|:---:|
+|:---:|---:|
 | 1 | 8 |
 | 2 | 6 |
 | 3 | 9 |
@@ -474,7 +549,7 @@ Se desea obtener el promedio de cinco estudiantes y determinar cuántos alcanzan
 ### ⚙️ Seguimiento del algoritmo
 
 | Iteración | Nota | Suma acumulada | Aprobados | Reprobados |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|---:|---:|---:|---:|
 | 1 | 8 | 8 | 1 | 0 |
 | 2 | 6 | 14 | 1 | 1 |
 | 3 | 9 | 23 | 2 | 1 |
@@ -483,20 +558,11 @@ Se desea obtener el promedio de cinco estudiantes y determinar cuántos alcanzan
 
 ### 📐 Fórmulas aplicadas
 
-Para obtener los resultados académicos se utilizan operaciones
-matemáticas que permiten determinar el promedio general del curso
-y el porcentaje de estudiantes aprobados y reprobados.
-
 #### 🔹 1. Cálculo del promedio general
-
-El promedio se obtiene mediante la suma de todas las calificaciones
-dividida entre la cantidad de estudiantes registrados.
 
 $$
 \text{Promedio} = \frac{\sum_{i=1}^{n} x_i}{n}
 $$
-
-**Aplicación con los datos del ejercicio**
 
 $$
 \text{Promedio} = \frac{8+6+9+10+7}{5}
@@ -508,34 +574,17 @@ $$
 
 #### 🔹 2. Porcentaje de estudiantes aprobados
 
-Se divide la cantidad de estudiantes aprobados entre el total
-de estudiantes y se multiplica el resultado por cien.
-
-$$
-\text{Porcentaje de aprobados} = \frac{\text{Aprobados}}{\text{Total de estudiantes}} \times 100
-$$
-
 $$
 \text{Aprobados} = \frac{4}{5} \times 100 = 80\%
 $$
 
 #### 🔹 3. Porcentaje de estudiantes reprobados
 
-Se determina la proporción de estudiantes que obtuvieron una
-calificación inferior a siete puntos.
-
-$$
-\text{Porcentaje de reprobados} = \frac{\text{Reprobados}}{\text{Total de estudiantes}} \times 100
-$$
-
 $$
 \text{Reprobados} = \frac{1}{5} \times 100 = 20\%
 $$
 
 #### 🔹 4. Comprobación de resultados
-
-La suma de los porcentajes de estudiantes aprobados y reprobados
-debe representar la totalidad del curso.
 
 $$
 80\% + 20\% = 100\%
@@ -551,17 +600,12 @@ $$
 
 ### 📈 Representación gráfica
 
-~~~mermaid
+```mermaid
 pie showData
     title Rendimiento académico del curso
     "Estudiantes aprobados" : 4
     "Estudiantes reprobados" : 1
-~~~
-
-> [!NOTE]
-> El 80 % de los estudiantes alcanzó la calificación mínima de
-> aprobación, mientras que el 20 % obtuvo una calificación inferior
-> a siete puntos. El promedio general del curso fue de 8 sobre 10.
+```
 
 ### 📊 Resultados
 
@@ -594,20 +638,28 @@ Nota máxima
 </tr>
 </table>
 
+> [!NOTE]
+> El 80 % de los estudiantes alcanzó la calificación mínima
+> de aprobación. El promedio general del curso fue de 8 sobre 10.
+
 ---
 
 <a id="comparaciones"></a>
 
 ## 🔬 Un mismo problema, tres soluciones
 
-Uno de los ejemplos más representativos de la evolución del aprendizaje durante la unidad corresponde a los sistemas de parqueadero universitario.
+Uno de los ejemplos más representativos de la evolución del
+aprendizaje durante la unidad corresponde a los sistemas de
+parqueadero universitario.
 
-Cada versión incorpora diferentes reglas, condiciones y mecanismos de almacenamiento de información.
+Cada versión incorpora diferentes reglas, condiciones y mecanismos
+de almacenamiento de información.
 
 > [!TIP]
 > **Caso de estudio**
 >
-> Un estudiante estaciona su automóvil durante tres horas un sábado y pierde su boleto de estacionamiento.
+> Un estudiante estaciona su automóvil durante tres horas un sábado
+> y pierde su boleto de estacionamiento.
 
 ### Comparación de resultados
 
@@ -637,7 +689,9 @@ Cada versión incorpora diferentes reglas, condiciones y mecanismos de almacenam
 | Almacenamiento mediante matrices | ❌ | ❌ | ✅ |
 | Reportes estadísticos detallados | ❌ | ❌ | ✅ |
 
-Esta comparación permite observar cómo un problema puede evolucionar desde un cálculo individual hasta un sistema capaz de administrar múltiples registros y generar reportes.
+La comparación permite observar cómo una solución puede evolucionar
+desde un cálculo individual hasta un sistema capaz de administrar
+múltiples registros y generar reportes.
 
 ---
 
@@ -645,15 +699,15 @@ Esta comparación permite observar cómo un problema puede evolucionar desde un 
 
 ```mermaid
 flowchart TD
-    A[🟢 Nivel 1 - Fundamentos] --> B[Variables y tipos de datos]
+    A[Nivel 1 - Fundamentos] --> B[Variables y tipos de datos]
     B --> C[Operadores y expresiones]
-    C --> D[🔵 Nivel 2 - Decisiones]
+    C --> D[Nivel 2 - Decisiones]
     D --> E[Condicionales y validaciones]
-    E --> F[🟡 Nivel 3 - Repetición]
+    E --> F[Nivel 3 - Repetición]
     F --> G[Ciclos y acumuladores]
-    G --> H[🟠 Nivel 4 - Organización de datos]
+    G --> H[Nivel 4 - Organización de datos]
     H --> I[Arreglos y matrices]
-    I --> J[🔴 Nivel 5 - Integración]
+    I --> J[Nivel 5 - Integración]
     J --> K[Sistemas con registros y reportes]
 
     style A fill:#2E7D32,color:#fff
@@ -670,9 +724,12 @@ flowchart TD
 
 ### Sistema de Historia Clínica Electrónica
 
-El proyecto integrador plantea el análisis y diseño de una solución informática destinada a gestionar información clínica, administrativa y operativa de una clínica o consultorio.
+El proyecto integrador plantea el análisis y diseño de una solución
+informática destinada a gestionar información clínica, administrativa
+y operativa de una clínica o consultorio.
 
-La documentación establece los requisitos que deberá cumplir el sistema, así como la planificación de su desarrollo mediante la metodología Scrum.
+La documentación establece los requisitos que deberá cumplir el
+sistema y la planificación de su desarrollo mediante Scrum.
 
 <table>
 <tr>
@@ -681,7 +738,7 @@ La documentación establece los requisitos que deberá cumplir el sistema, así 
 ### 🖥️ Aplicación de escritorio
 
 - Operación local.
-- Funcionamiento sin conexión.
+- Funcionamiento previsto sin conexión.
 - Registro de información.
 - Gestión de pacientes.
 - Sincronización de datos.
@@ -699,7 +756,6 @@ La documentación establece los requisitos que deberá cumplir el sistema, así 
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -738,7 +794,9 @@ La documentación establece los requisitos que deberá cumplir el sistema, así 
 | 6 | Aceptación y entrega final |
 
 > [!NOTE]
-> El material de esta unidad corresponde a la especificación y planificación del proyecto integrador. Las funcionalidades descritas representan el alcance previsto del sistema.
+> El material de esta unidad corresponde a la especificación y
+> planificación del proyecto integrador. Las funcionalidades
+> descritas representan el alcance previsto durante esta fase.
 
 <div align="center">
 
@@ -760,11 +818,11 @@ La documentación establece los requisitos que deberá cumplir el sistema, así 
 
 | Herramienta | Utilidad |
 |:---|:---|
-| ☕ Java | Implementación de algoritmos y programas |
+| ☕ Java | Implementación de algoritmos |
 | ⚙️ C++ | Desarrollo y comparación de soluciones |
 | 📂 GitHub | Organización y almacenamiento del código |
 | 📊 Draw.io | Elaboración de diagramas de flujo |
-| 📝 Markdown | Documentación de los proyectos |
+| 📝 Markdown | Documentación de proyectos |
 | 📄 PDF | Presentación de informes académicos |
 | 📑 Word | Elaboración de documentos y análisis |
 
@@ -772,33 +830,37 @@ La documentación establece los requisitos que deberá cumplir el sistema, así 
 
 ## 📁 Documentación disponible
 
-Cada carpeta contiene diferentes recursos según los requisitos de la actividad.
-
 | Recurso | Formato | Descripción |
 |:---|:---:|:---|
 | ☕ Código Java | `.java` | Implementación del algoritmo |
 | ⚙️ Código C++ | `.cpp` | Implementación alternativa |
-| 📊 Diagramas de flujo | `.png` / `.svg` | Representación gráfica del algoritmo |
-| 📄 Informes | `.pdf` / `.docx` | Análisis y desarrollo de las actividades |
-| 🎨 Infografías | `.pdf` / `.png` / `.jpg` | Resumen visual de los ejercicios |
-| 📖 Documentación | `.md` | Explicación del funcionamiento de cada actividad |
+| 📊 Diagramas de flujo | `.png` / `.svg` | Representación gráfica |
+| 📄 Informes | `.pdf` / `.docx` | Análisis y desarrollo |
+| 🎨 Infografías | `.pdf` / `.png` / `.jpg` | Resumen visual |
+| 📖 Documentación | `.md` | Explicación del funcionamiento |
 
 ---
 
 ## 🧪 Registro de comprobaciones
 
-Durante la preparación de la documentación se realizaron ejecuciones de los programas disponibles para comprobar ejemplos de funcionamiento y registrar sus resultados.
+Durante la preparación de la documentación se realizaron
+ejecuciones de los programas disponibles para comprobar ejemplos
+de funcionamiento y registrar sus resultados.
 
 | Lenguaje | Entorno | Ejecuciones completadas |
-|:---|:---|:---:|
+|:---|:---|---:|
 | ☕ Java | OpenJDK 21 | 35 |
 | ⚙️ C++ | g++ C++17 | 34 |
 | **Total** | | **69** |
 
 > [!WARNING]
-> En la versión revisada del repositorio, el archivo `Jean.cpp` se encontraba vacío. El ejercicio de gestión de un jean dispone de una implementación funcional en Java.
+> En la versión revisada del repositorio, el archivo Jean.cpp
+> se encontraba vacío. El ejercicio de gestión de un jean dispone
+> de una implementación funcional en Java.
 
-Las ejecuciones corresponden a casos de prueba específicos. La comprobación de todas las combinaciones posibles requiere pruebas adicionales.
+Las ejecuciones corresponden a casos de prueba específicos.
+La comprobación de todas las combinaciones posibles requiere
+pruebas adicionales.
 
 ---
 
@@ -810,7 +872,8 @@ Las ejecuciones corresponden a casos de prueba específicos. La comprobación de
 
 ### 🎬 Cine Campus
 
-Sistema de adquisición de entradas que permite seleccionar formatos, aplicar promociones y calcular recargos.
+Sistema de adquisición de entradas que permite seleccionar
+formatos, aplicar promociones y calcular recargos.
 
 **Conceptos principales**
 
@@ -826,7 +889,8 @@ Sistema de adquisición de entradas que permite seleccionar formatos, aplicar pr
 
 ### 🏦 Sistema de cuentas bancarias
 
-Simulación de operaciones mediante la administración de varias cuentas pertenecientes a un cliente.
+Simulación de operaciones mediante la administración de varias
+cuentas pertenecientes a un cliente.
 
 **Conceptos principales**
 
@@ -845,7 +909,8 @@ Simulación de operaciones mediante la administración de varias cuentas pertene
 
 ### 🎓 Sistema académico integrador
 
-Programa que permite registrar estudiantes, calcular promedios y determinar su clasificación académica.
+Programa que permite registrar estudiantes, calcular promedios
+y determinar su clasificación académica.
 
 **Conceptos principales**
 
@@ -861,7 +926,8 @@ Programa que permite registrar estudiantes, calcular promedios y determinar su c
 
 ### 🚘 Parqueadero integrador
 
-Sistema que permite administrar hasta cincuenta registros de vehículos y generar estadísticas de recaudación.
+Sistema que permite administrar hasta cincuenta registros de
+vehículos y generar estadísticas de recaudación.
 
 **Conceptos principales**
 
@@ -881,8 +947,6 @@ Sistema que permite administrar hasta cincuenta registros de vehículos y genera
 <a id="aprendizajes"></a>
 
 ## 🏆 Aprendizajes alcanzados
-
-El desarrollo de las actividades de esta unidad permitió aplicar progresivamente los fundamentos de la programación estructurada y comprender la importancia de diseñar algoritmos antes de implementar una solución.
 
 ### 📋 Temas trabajados
 
@@ -910,13 +974,47 @@ El desarrollo de las actividades de esta unidad permitió aplicar progresivament
 
 ## 📝 Conclusiones
 
-La Unidad 1 constituye la base para el desarrollo de habilidades relacionadas con el análisis, diseño e implementación de soluciones informáticas.
+La Unidad 1 constituye la base para el desarrollo de habilidades
+relacionadas con el análisis, diseño e implementación de soluciones
+informáticas.
 
-La utilización de estructuras de selección y repetición permitió resolver problemas de diferente complejidad, mientras que el manejo de arreglos y matrices facilitó la organización de múltiples registros dentro de un mismo programa.
+La utilización de estructuras de selección y repetición permitió
+resolver problemas de diferente complejidad, mientras que el manejo
+de arreglos y matrices facilitó la organización de múltiples
+registros dentro de un mismo programa.
 
-La implementación de soluciones en Java y C++ permitió reconocer las diferencias sintácticas entre ambos lenguajes y comprender que los principios de la lógica algorítmica pueden aplicarse independientemente de la tecnología utilizada.
+La implementación de soluciones en Java y C++ permitió reconocer
+las diferencias sintácticas entre ambos lenguajes y comprender que
+los principios de la lógica algorítmica pueden aplicarse
+independientemente de la tecnología utilizada.
 
-Finalmente, la elaboración de diagramas de flujo, informes, infografías y documentación técnica fortaleció la capacidad de comunicar el funcionamiento de una solución y mantener una organización adecuada de los proyectos académicos.
+Finalmente, la elaboración de diagramas de flujo, informes,
+infografías y documentación técnica fortaleció la capacidad de
+comunicar el funcionamiento de una solución y mantener una
+organización adecuada de los proyectos académicos.
+
+---
+
+## 📌 Navegación del repositorio
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+### 🏠 Inicio
+
+[Repositorio principal](../README.md)
+
+</td>
+<td align="center" width="50%">
+
+### 📗 Unidad 2
+
+[Continuar aprendizaje ➡️](../Unidad%20-%202/README.md)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -940,6 +1038,6 @@ Ambato - Ecuador 🇪🇨
 
 *Aprendiendo a transformar problemas en soluciones mediante la programación.*
 
-[⬆️ Volver al inicio](#-unidad-1)
+[⬆️ Volver al inicio](#inicio)
 
 </div>
