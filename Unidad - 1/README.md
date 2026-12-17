@@ -1,15 +1,3 @@
-<div align="center">
-
-# 🚀 UNIDAD 1
-## Algoritmos y Lógica de Programación
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white">
-
-<br><br>
-
 **Universidad Técnica de Ambato**
 
 *Facultad de Ingeniería en Sistemas, Electrónica e Industrial*
