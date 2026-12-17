@@ -701,6 +701,33 @@ flowchart TD
 
 ## 💻 Ejemplo de escritura y lectura
 
+El siguiente programa permite almacenar información académica
+de estudiantes en un archivo de texto y recuperar posteriormente
+su contenido mediante una lectura secuencial.
+
+Para su implementación se utilizan las clases `FileWriter`,
+`FileReader` y `BufferedReader`, pertenecientes al paquete
+`java.io` de Java.
+
+### 🎯 Objetivos del ejercicio
+
+- Crear un archivo de texto desde Java.
+- Registrar información de diferentes estudiantes.
+- Separar los registros mediante saltos de línea.
+- Recuperar información almacenada.
+- Implementar el cierre automático de recursos.
+- Controlar posibles errores de entrada y salida.
+
+### 📥 Datos de entrada
+
+| N.º | Estudiante | Calificación |
+|:---:|:---|---:|
+| 01 | Antony | 9,5 |
+| 02 | Maria | 8,0 |
+| 03 | Carlos | 7,5 |
+
+### ☕ Implementación en Java
+
 ```java
 import java.io.*;
 
@@ -709,34 +736,180 @@ public class ManejoArchivos {
     public static void main(String[] args) {
 
         try {
+
+            // Creación y escritura del archivo
             try (FileWriter escritor =
                      new FileWriter("estudiantes.txt")) {
 
-                escritor.write("Antony,9.5\\n");
-                escritor.write("Maria,8.0\\n");
-                escritor.write("Carlos,7.5\\n");
+                escritor.write("Antony,9.5\n");
+                escritor.write("Maria,8.0\n");
+                escritor.write("Carlos,7.5\n");
             }
 
+            // Apertura y lectura del archivo
             try (BufferedReader lector =
                      new BufferedReader(
                          new FileReader("estudiantes.txt"))) {
 
                 String linea;
 
+                // Recorrer todas las líneas del archivo
                 while ((linea = lector.readLine()) != null) {
+
                     System.out.println(linea);
+
                 }
             }
 
         } catch (IOException e) {
-            System.out.println("Error: " + e.getMessage());
+
+            System.out.println(
+                "Error al manejar el archivo: "
+                + e.getMessage()
+            );
         }
     }
 }
 ```
 
-> [!NOTE]
-> Para escribir cada estudiante en una línea diferente, utiliza la secuencia de escape de Java `\n` dentro de cada cadena. El ejemplo debe ejecutarse en una carpeta de pruebas porque reemplaza el contenido previo de `estudiantes.txt`.
+### ⚙️ Funcionamiento del algoritmo
+
+```mermaid
+flowchart TD
+    A[Inicio] --> B[Crear o abrir estudiantes.txt]
+    B --> C[Escribir registros]
+    C --> D[Cerrar escritor]
+    D --> E[Abrir archivo para lectura]
+    E --> F[Leer siguiente línea]
+    F --> G{¿La línea es distinta de null?}
+    G -->|Sí| H[Mostrar información en consola]
+    H --> F
+    G -->|No| I[Cerrar lector]
+    I --> J[Fin]
+    B -.->|Error de entrada o salida| K[Capturar IOException]
+    C -.-> K
+    E -.-> K
+    F -.-> K
+    K --> L[Mostrar mensaje de error]
+    L --> J
+
+    style A fill:#1565C0,color:#fff
+    style B fill:#6A1B9A,color:#fff
+    style C fill:#00897B,color:#fff
+    style G fill:#F9A825,color:#000
+    style H fill:#2E7D32,color:#fff
+    style K fill:#C62828,color:#fff
+    style J fill:#1565C0,color:#fff
+```
+
+### 🔍 Explicación del código
+
+| Instrucción | Función dentro del programa |
+|:---|:---|
+| `import java.io.*` | Importa las clases necesarias para trabajar con archivos |
+| `FileWriter` | Permite crear y escribir información en un archivo |
+| `write()` | Escribe una cadena de caracteres |
+| `\n` | Introduce un salto de línea |
+| `FileReader` | Permite leer caracteres desde un archivo |
+| `BufferedReader` | Facilita la lectura de líneas completas |
+| `String linea` | Almacena temporalmente cada registro leído |
+| `readLine()` | Recupera la siguiente línea disponible |
+| `while` | Repite la lectura mientras exista información |
+| `null` | Indica que se alcanzó el final del archivo |
+| `try-with-resources` | Cierra automáticamente los recursos |
+| `catch` | Captura y gestiona excepciones |
+| `IOException` | Representa errores de entrada y salida |
+| `getMessage()` | Obtiene la descripción del error |
+
+---
+
+### 📄 Contenido del archivo generado
+
+**Nombre del archivo:** `estudiantes.txt`
+
+```text
+Antony,9.5
+Maria,8.0
+Carlos,7.5
+```
+
+Cada línea representa un registro independiente compuesto por
+el nombre del estudiante y su calificación, separados mediante
+una coma.
+
+### 🧪 Prueba de escritorio
+
+| Iteración | Valor de linea | Condición | Acción |
+|:---:|:---|:---:|:---|
+| 1 | Antony,9.5 | Verdadera | Mostrar registro |
+| 2 | Maria,8.0 | Verdadera | Mostrar registro |
+| 3 | Carlos,7.5 | Verdadera | Mostrar registro |
+| 4 | null | Falsa | Finalizar lectura |
+
+### 🖥️ Resultado esperado en consola
+
+```text
+Antony,9.5
+Maria,8.0
+Carlos,7.5
+```
+
+### 📊 Resumen de la ejecución esperada
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+
+### 📄 1
+Archivo generado
+
+</td>
+<td align="center" width="25%">
+
+### ✍️ 3
+Registros escritos
+
+</td>
+<td align="center" width="25%">
+
+### 📖 3
+Registros leídos
+
+</td>
+<td align="center" width="25%">
+
+### ✅ 0
+Errores esperados
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛡️ Manejo de excepciones
+
+El manejo de excepciones permite controlar situaciones inesperadas
+que pueden presentarse durante la manipulación de archivos.
+
+| Posible problema | Consecuencia | Medida de control |
+|:---|:---|:---|
+| Archivo inexistente durante la lectura | Imposibilidad de recuperar información | Comprobar la ruta |
+| Permisos insuficientes | Error de acceso | Verificar permisos |
+| Ruta incorrecta | Error de apertura | Validar el directorio |
+| Espacio insuficiente | Error de escritura | Comprobar almacenamiento |
+| Recursos abiertos | Consumo innecesario de recursos | Utilizar try-with-resources |
+
+> [!IMPORTANT]
+> La instrucción `new FileWriter("estudiantes.txt")` reemplaza
+> el contenido anterior del archivo si este ya existe. Para
+> conservar los registros anteriores y agregar información
+> adicional se debe utilizar el modo de anexado.
+
+> [!TIP]
+> El uso de try-with-resources permite cerrar automáticamente
+> los archivos al finalizar cada bloque, incluso cuando ocurre
+> una excepción durante su procesamiento.
 
 ## 📊 Diferencias entre escritura y anexado
 
